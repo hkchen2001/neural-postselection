@@ -1,0 +1,611 @@
+{
+  "scope": "Fresh simulated samples, actual Bell correctness-label generation, checkpoint loading and finite logits. No statistical LER agreement claim.",
+  "checks": [
+    {
+      "path": "models/bell_single_round/d5.pt",
+      "family": "bell_single_round",
+      "distance": 5,
+      "role": "postselector",
+      "sha256": "09d3663eae4001711ca89c03da174e370535cb10f5ee6bb2ae44b539e6f84327",
+      "epoch": 8,
+      "input_shape": [
+        8,
+        1,
+        6,
+        6
+      ],
+      "output_shape": [
+        8
+      ],
+      "input_representation": "measured joint parity only; final readout withheld",
+      "finite_logits": true,
+      "checkpoint_status": "present"
+    },
+    {
+      "path": "models/bell_single_round/d7.pt",
+      "family": "bell_single_round",
+      "distance": 7,
+      "role": "postselector",
+      "sha256": "5f5cdaadeb81610cad70b81dd6c45ba0c7da34bb031675744633f1c8cbd8cf8e",
+      "epoch": 2,
+      "input_shape": [
+        8,
+        1,
+        8,
+        8
+      ],
+      "output_shape": [
+        8
+      ],
+      "input_representation": "measured joint parity only; final readout withheld",
+      "finite_logits": true,
+      "checkpoint_status": "present"
+    },
+    {
+      "path": "models/bell_single_round/d9.pt",
+      "family": "bell_single_round",
+      "distance": 9,
+      "role": "postselector",
+      "sha256": "aff13aca82235637d0d1539b05e1aeea4774c139cd2a806cbb1e132a601c0ca6",
+      "epoch": 4,
+      "input_shape": [
+        8,
+        1,
+        10,
+        10
+      ],
+      "output_shape": [
+        8
+      ],
+      "input_representation": "measured joint parity only; final readout withheld",
+      "finite_logits": true,
+      "checkpoint_status": "present"
+    },
+    {
+      "path": "models/bell_single_round/d11.pt",
+      "family": "bell_single_round",
+      "distance": 11,
+      "role": "postselector",
+      "sha256": "b2747f35f292c464b33e6f6c0b6f8c3b68b56db9eb3f1ff8fed19c03afb8d740",
+      "epoch": 6,
+      "input_shape": [
+        8,
+        1,
+        12,
+        12
+      ],
+      "output_shape": [
+        8
+      ],
+      "input_representation": "measured joint parity only; final readout withheld",
+      "finite_logits": true,
+      "checkpoint_status": "present"
+    },
+    {
+      "path": "models/bell_reference_decoder/d5.pt",
+      "family": "bell_reference_decoder",
+      "distance": 5,
+      "role": "reference decoder",
+      "sha256": "c8edd363bd8da8f190238a5bf43124df01892804a160e74d513d5245041776dd",
+      "epoch": 10,
+      "input_shape": [
+        8,
+        2,
+        6,
+        6
+      ],
+      "output_shape": [
+        8,
+        4
+      ],
+      "input_representation": "even2",
+      "finite_logits": true,
+      "checkpoint_status": "present"
+    },
+    {
+      "path": "models/bell_reference_decoder/d7.pt",
+      "family": "bell_reference_decoder",
+      "distance": 7,
+      "role": "reference decoder",
+      "sha256": "914387794252d3fc2420325c36346a32d5b4625090789bccd205d8c728ff789c",
+      "epoch": 10,
+      "input_shape": [
+        8,
+        2,
+        8,
+        8
+      ],
+      "output_shape": [
+        8,
+        4
+      ],
+      "input_representation": "even2",
+      "finite_logits": true,
+      "checkpoint_status": "present"
+    },
+    {
+      "path": "models/bell_reference_decoder/d9.pt",
+      "family": "bell_reference_decoder",
+      "distance": 9,
+      "role": "reference decoder",
+      "sha256": "3afc5395d938eadc519b694f631491ca5ed32ce855ebc3bd6ab63d1a9538d402",
+      "epoch": 10,
+      "input_shape": [
+        8,
+        2,
+        10,
+        10
+      ],
+      "output_shape": [
+        8,
+        4
+      ],
+      "input_representation": "even2",
+      "finite_logits": true,
+      "checkpoint_status": "present"
+    },
+    {
+      "path": "models/bell_reference_decoder/d11.pt",
+      "family": "bell_reference_decoder",
+      "distance": 11,
+      "role": "reference decoder",
+      "sha256": "8597b8e2835d9245b38a6b758ca05123fad7bbe7a6088b315224f92d3026abdc",
+      "epoch": 10,
+      "input_shape": [
+        8,
+        2,
+        12,
+        12
+      ],
+      "output_shape": [
+        8,
+        4
+      ],
+      "input_representation": "even2",
+      "finite_logits": true,
+      "checkpoint_status": "present"
+    },
+    {
+      "path": "models/bell_single_round_q001/d5.pt",
+      "family": "bell_single_round_q001",
+      "distance": 5,
+      "role": "postselector",
+      "sha256": "e80d9f1ad982175800f74e12944d9ed8fe6b26c97734c4cf19f0ab7ae18b7b51",
+      "epoch": 10,
+      "input_shape": [
+        8,
+        1,
+        6,
+        6
+      ],
+      "output_shape": [
+        8
+      ],
+      "input_representation": "measured joint parity only; final readout withheld",
+      "finite_logits": true,
+      "checkpoint_status": "present"
+    },
+    {
+      "path": "models/bell_single_round_q001/d7.pt",
+      "family": "bell_single_round_q001",
+      "distance": 7,
+      "role": "postselector",
+      "sha256": "b68ee101ebeb43016d1572c705134105a705da80aac35300dd056086878434e6",
+      "epoch": 9,
+      "input_shape": [
+        8,
+        1,
+        8,
+        8
+      ],
+      "output_shape": [
+        8
+      ],
+      "input_representation": "measured joint parity only; final readout withheld",
+      "finite_logits": true,
+      "checkpoint_status": "present"
+    },
+    {
+      "path": "models/bell_single_round_q001/d9.pt",
+      "family": "bell_single_round_q001",
+      "distance": 9,
+      "role": "postselector",
+      "sha256": "4f85349e1031146778a72f60124c2d15e7b27659e2b43513d1aaa4494eaf70b7",
+      "epoch": 8,
+      "input_shape": [
+        8,
+        1,
+        10,
+        10
+      ],
+      "output_shape": [
+        8
+      ],
+      "input_representation": "measured joint parity only; final readout withheld",
+      "finite_logits": true,
+      "checkpoint_status": "present"
+    },
+    {
+      "path": "models/bell_reference_decoder_q001/d5.pt",
+      "family": "bell_reference_decoder_q001",
+      "distance": 5,
+      "role": "reference decoder",
+      "sha256": "35af5087df6aa19cdb7c121a2ce775c75cd6efe56a2b9b536ad39b9dc6b57e2e",
+      "epoch": 10,
+      "input_shape": [
+        8,
+        1,
+        6,
+        6
+      ],
+      "output_shape": [
+        8,
+        4
+      ],
+      "input_representation": "even1ro",
+      "finite_logits": true,
+      "checkpoint_status": "present"
+    },
+    {
+      "path": "models/bell_reference_decoder_q001/d7.pt",
+      "family": "bell_reference_decoder_q001",
+      "distance": 7,
+      "role": "reference decoder",
+      "sha256": "f89b6c4237f3d9c0d6c2b9dccb598bfe3a2f1435b3ffb28a8c11714c1537ff68",
+      "epoch": 10,
+      "input_shape": [
+        8,
+        1,
+        8,
+        8
+      ],
+      "output_shape": [
+        8,
+        4
+      ],
+      "input_representation": "even1ro",
+      "finite_logits": true,
+      "checkpoint_status": "present"
+    },
+    {
+      "path": "models/bell_reference_decoder_q001/d9.pt",
+      "family": "bell_reference_decoder_q001",
+      "distance": 9,
+      "role": "reference decoder",
+      "sha256": "fffe1aecc920dae12ed66abe066fc0d666314ab454d9d21dd79d7de099af6230",
+      "epoch": 10,
+      "input_shape": [
+        8,
+        1,
+        10,
+        10
+      ],
+      "output_shape": [
+        8,
+        4
+      ],
+      "input_representation": "even1ro",
+      "finite_logits": true,
+      "checkpoint_status": "present"
+    },
+    {
+      "path": "models/bell_d_round/d5.pt",
+      "family": "bell_d_round",
+      "distance": 5,
+      "role": "postselector",
+      "sha256": "3c9217805c9370bdbb049d132abbad95d41047dcca3fc8a6e5d8b097e7d4a231",
+      "epoch": 10,
+      "input_shape": [
+        8,
+        2,
+        5,
+        6,
+        6
+      ],
+      "output_shape": [
+        8
+      ],
+      "input_representation": "historical raw measured volumes; final readout withheld",
+      "finite_logits": true,
+      "checkpoint_status": "present"
+    },
+    {
+      "path": "models/bell_d_round/d7.pt",
+      "family": "bell_d_round",
+      "distance": 7,
+      "role": "postselector",
+      "sha256": "393ce93b356661c8048e5cd4ae562ff4f8f4a340bf3493c527f2eef08fdd361c",
+      "epoch": 10,
+      "input_shape": [
+        8,
+        2,
+        7,
+        8,
+        8
+      ],
+      "output_shape": [
+        8
+      ],
+      "input_representation": "historical raw measured volumes; final readout withheld",
+      "finite_logits": true,
+      "checkpoint_status": "present"
+    },
+    {
+      "path": "models/bell_d_round/d9_epoch6.pt",
+      "family": "bell_d_round",
+      "distance": 9,
+      "role": "postselector",
+      "sha256": "d09a7383d9023ba3db87758aa48ef119c20390d0c42a6a581cc5ff78e884460f",
+      "epoch": 6,
+      "input_shape": [
+        8,
+        2,
+        9,
+        10,
+        10
+      ],
+      "output_shape": [
+        8
+      ],
+      "input_representation": "historical raw measured volumes; final readout withheld",
+      "finite_logits": true,
+      "checkpoint_status": "alternative",
+      "limitation": "Fig. 4(b), d=9 d-round curve uses epoch 4. This is epoch 6 and must not be represented as the checkpoint behind those saved counts."
+    },
+    {
+      "path": "models/mbqc_single_rate_noisy_readout/d5.pt",
+      "family": "mbqc_single_rate_noisy_readout",
+      "distance": 5,
+      "role": "postselector",
+      "sha256": "4f715fa0023a05a6b1d63cf3b2c4d3743ca50e27055bd0eac9c9d18a1bdfcdaf",
+      "epoch": 4,
+      "input_shape": [
+        8,
+        1,
+        4,
+        4,
+        5
+      ],
+      "output_shape": [
+        8
+      ],
+      "input_representation": "visible detector volume; initial and final layers withheld",
+      "finite_logits": true,
+      "checkpoint_status": "present"
+    },
+    {
+      "path": "models/mbqc_single_rate_noisy_readout/d7.pt",
+      "family": "mbqc_single_rate_noisy_readout",
+      "distance": 7,
+      "role": "postselector",
+      "sha256": "10774a16121de070d139c7eb31d2099881ec3ce04e48521144751fb9d8cd463c",
+      "epoch": 4,
+      "input_shape": [
+        8,
+        1,
+        6,
+        6,
+        7
+      ],
+      "output_shape": [
+        8
+      ],
+      "input_representation": "visible detector volume; initial and final layers withheld",
+      "finite_logits": true,
+      "checkpoint_status": "present"
+    },
+    {
+      "path": "models/mbqc_single_rate_noisy_readout/d9.pt",
+      "family": "mbqc_single_rate_noisy_readout",
+      "distance": 9,
+      "role": "postselector",
+      "sha256": "f3c458d5dec88f5a8a6fd87c4fb875ec5cd632c565f1f6630055e251bf2ce14e",
+      "epoch": 4,
+      "input_shape": [
+        8,
+        1,
+        8,
+        8,
+        9
+      ],
+      "output_shape": [
+        8
+      ],
+      "input_representation": "visible detector volume; initial and final layers withheld",
+      "finite_logits": true,
+      "checkpoint_status": "present"
+    },
+    {
+      "path": "models/mbqc_single_rate_perfect_readout/d5.pt",
+      "family": "mbqc_single_rate_perfect_readout",
+      "distance": 5,
+      "role": "postselector",
+      "sha256": "6d00d18650f38a6b54746e5ed8f1cda771e107779327444191dddbdcaaa07617",
+      "epoch": 3,
+      "input_shape": [
+        8,
+        1,
+        4,
+        4,
+        5
+      ],
+      "output_shape": [
+        8
+      ],
+      "input_representation": "visible detector volume; initial and final layers withheld",
+      "finite_logits": true,
+      "checkpoint_status": "present"
+    },
+    {
+      "path": "models/mbqc_single_rate_perfect_readout/d7.pt",
+      "family": "mbqc_single_rate_perfect_readout",
+      "distance": 7,
+      "role": "postselector",
+      "sha256": "ce9adf68050d38518e2669ad041749d2bdea2d5ca2abfd2d5390cd8c7489bdec",
+      "epoch": 4,
+      "input_shape": [
+        8,
+        1,
+        6,
+        6,
+        7
+      ],
+      "output_shape": [
+        8
+      ],
+      "input_representation": "visible detector volume; initial and final layers withheld",
+      "finite_logits": true,
+      "checkpoint_status": "present"
+    },
+    {
+      "path": "models/mbqc_single_rate_perfect_readout/d9.pt",
+      "family": "mbqc_single_rate_perfect_readout",
+      "distance": 9,
+      "role": "postselector",
+      "sha256": "bb9adfc98bf09ff472b86c81ea55c37a4cc6962dad8842692937bdb257f066e5",
+      "epoch": 4,
+      "input_shape": [
+        8,
+        1,
+        8,
+        8,
+        9
+      ],
+      "output_shape": [
+        8
+      ],
+      "input_representation": "visible detector volume; initial and final layers withheld",
+      "finite_logits": true,
+      "checkpoint_status": "present"
+    },
+    {
+      "path": "models/mbqc_perfect_readout_film/d5.pt",
+      "family": "mbqc_perfect_readout_film",
+      "distance": 5,
+      "role": "postselector",
+      "sha256": "b3842d8fe913e5b6a4373e7dafd0becb5db07e8d2facba17b32ee4894ab49ad7",
+      "epoch": 3,
+      "input_shape": [
+        8,
+        1,
+        4,
+        4,
+        5
+      ],
+      "output_shape": [
+        8
+      ],
+      "input_representation": "visible detector volume; initial and final layers withheld",
+      "finite_logits": true,
+      "checkpoint_status": "present"
+    },
+    {
+      "path": "models/mbqc_perfect_readout_film/d7.pt",
+      "family": "mbqc_perfect_readout_film",
+      "distance": 7,
+      "role": "postselector",
+      "sha256": "9e187f062da682e1c45c57a18183317ea5277f84e9027db1589d838c2cbfe0de",
+      "epoch": 3,
+      "input_shape": [
+        8,
+        1,
+        6,
+        6,
+        7
+      ],
+      "output_shape": [
+        8
+      ],
+      "input_representation": "visible detector volume; initial and final layers withheld",
+      "finite_logits": true,
+      "checkpoint_status": "present"
+    },
+    {
+      "path": "models/mbqc_perfect_readout_film/d9.pt",
+      "family": "mbqc_perfect_readout_film",
+      "distance": 9,
+      "role": "postselector",
+      "sha256": "c36f7e61818dbe19c6fcaa97af171f0d698963a4245c56fc857e9429f6c16731",
+      "epoch": 3,
+      "input_shape": [
+        8,
+        1,
+        8,
+        8,
+        9
+      ],
+      "output_shape": [
+        8
+      ],
+      "input_representation": "visible detector volume; initial and final layers withheld",
+      "finite_logits": true,
+      "checkpoint_status": "present"
+    },
+    {
+      "path": "models/mbqc_noisy_readout_film/d5.pt",
+      "family": "mbqc_noisy_readout_film",
+      "distance": 5,
+      "role": "postselector",
+      "sha256": "f1859708858bd403428c7fd9efca42b59ef979f99a0dadc26b1acad35e0d0b1c",
+      "epoch": 3,
+      "input_shape": [
+        8,
+        1,
+        4,
+        4,
+        5
+      ],
+      "output_shape": [
+        8
+      ],
+      "input_representation": "visible detector volume; initial and final layers withheld",
+      "finite_logits": true,
+      "checkpoint_status": "present"
+    },
+    {
+      "path": "models/mbqc_noisy_readout_film/d7.pt",
+      "family": "mbqc_noisy_readout_film",
+      "distance": 7,
+      "role": "postselector",
+      "sha256": "0f4de12f4c9129bc456edccadb3146bf14507abb5fbc5715879245b25f75b121",
+      "epoch": 3,
+      "input_shape": [
+        8,
+        1,
+        6,
+        6,
+        7
+      ],
+      "output_shape": [
+        8
+      ],
+      "input_representation": "visible detector volume; initial and final layers withheld",
+      "finite_logits": true,
+      "checkpoint_status": "present"
+    },
+    {
+      "path": "models/mbqc_noisy_readout_film/d9.pt",
+      "family": "mbqc_noisy_readout_film",
+      "distance": 9,
+      "role": "postselector",
+      "sha256": "6d7825b3884bb83d0781ad6fea1bd3c494b73ce252fc0a8cbe08c9dda0813507",
+      "epoch": 3,
+      "input_shape": [
+        8,
+        1,
+        8,
+        8,
+        9
+      ],
+      "output_shape": [
+        8
+      ],
+      "input_representation": "visible detector volume; initial and final layers withheld",
+      "finite_logits": true,
+      "checkpoint_status": "present"
+    }
+  ],
+  "alternative_checkpoints": [
+    "models/bell_d_round/d9_epoch6.pt"
+  ]
+}

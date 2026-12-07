@@ -1,0 +1,679 @@
+{
+  "date": "2026-12-07",
+  "scope": "Small CPU interface checks, not paper-scale convergence or LER validation.",
+  "inference": [
+    {
+      "step": "final_film_chain_d5",
+      "returncode": 0,
+      "env": {
+        "DISTANCE": "5",
+        "P": ".025",
+        "CKPT": "${REPO}/models/mbqc_noisy_readout_film/d5.pt",
+        "OUT": "${SMOKE_OUTPUT}/final_film_chain_d5.npz",
+        "N_CAL": "32",
+        "N_BLOCKS_TOTAL": "100",
+        "BATCH": "8",
+        "CHAIN_BATCH": "10",
+        "ACCS": "1.0,0.5",
+        "TIE_BREAK": "1",
+        "MAX_CHAINS": "10",
+        "TIME_LIMIT_SEC": "60"
+      }
+    },
+    {
+      "step": "final_film_chain_d7",
+      "returncode": 0,
+      "env": {
+        "DISTANCE": "7",
+        "P": ".025",
+        "CKPT": "${REPO}/models/mbqc_noisy_readout_film/d7.pt",
+        "OUT": "${SMOKE_OUTPUT}/final_film_chain_d7.npz",
+        "N_CAL": "32",
+        "N_BLOCKS_TOTAL": "100",
+        "BATCH": "8",
+        "CHAIN_BATCH": "10",
+        "ACCS": "1.0,0.5",
+        "TIE_BREAK": "1",
+        "MAX_CHAINS": "10",
+        "TIME_LIMIT_SEC": "60"
+      }
+    },
+    {
+      "step": "final_film_chain_d9",
+      "returncode": 0,
+      "env": {
+        "DISTANCE": "9",
+        "P": ".025",
+        "CKPT": "${REPO}/models/mbqc_noisy_readout_film/d9.pt",
+        "OUT": "${SMOKE_OUTPUT}/final_film_chain_d9.npz",
+        "N_CAL": "32",
+        "N_BLOCKS_TOTAL": "100",
+        "BATCH": "8",
+        "CHAIN_BATCH": "10",
+        "ACCS": "1.0,0.5",
+        "TIE_BREAK": "1",
+        "MAX_CHAINS": "10",
+        "TIME_LIMIT_SEC": "60"
+      }
+    },
+    {
+      "step": "pg_chain",
+      "returncode": 0,
+      "env": {
+        "DISTANCE": "5",
+        "P": ".025",
+        "SCORER": "pg",
+        "PG_METHOD": "recursive_shadow_estimation",
+        "OUT": "${SMOKE_OUTPUT}/pg_chain.npz",
+        "N_CAL": "16",
+        "N_BLOCKS_TOTAL": "40",
+        "BATCH": "4",
+        "CHAIN_BATCH": "10",
+        "ACCS": "1.0,0.5",
+        "TIE_BREAK": "1",
+        "MAX_CHAINS": "4",
+        "TIME_LIMIT_SEC": "60"
+      }
+    },
+    {
+      "step": "bell3d_smoke_evaluate",
+      "returncode": 0,
+      "env": {
+        "DISTANCE": "5",
+        "P": ".025",
+        "CKPT": "${SMOKE_OUTPUT}/bell3d.pt",
+        "OUTPUT": "${SMOKE_OUTPUT}/bell3d_eval.npz",
+        "DUMP_PATH": "${SMOKE_OUTPUT}/bell3d_logits.npz",
+        "DUMP_SHOTS": "16",
+        "SHOTS": "32",
+        "CHUNK_SHOTS": "16",
+        "BATCH_SIZE": "4",
+        "TIME_LIMIT_SEC": "60"
+      }
+    }
+  ],
+  "pretrained": {
+    "scope": "Fresh simulated inputs, checkpoint loading and finite logits only; no LER accuracy claim.",
+    "checks": [
+      {
+        "path": "models/bell_single_round_q001/d5.pt",
+        "epoch": 10,
+        "input_shape": [
+          8,
+          1,
+          6,
+          6
+        ],
+        "finite_logits": true
+      },
+      {
+        "path": "models/mbqc_noisy_readout_film/d5.pt",
+        "epoch": 3,
+        "input_shape": [
+          8,
+          1,
+          4,
+          4,
+          5
+        ],
+        "finite_logits": true
+      },
+      {
+        "path": "models/bell_single_round_q001/d7.pt",
+        "epoch": 9,
+        "input_shape": [
+          8,
+          1,
+          8,
+          8
+        ],
+        "finite_logits": true
+      },
+      {
+        "path": "models/mbqc_noisy_readout_film/d7.pt",
+        "epoch": 3,
+        "input_shape": [
+          8,
+          1,
+          6,
+          6,
+          7
+        ],
+        "finite_logits": true
+      },
+      {
+        "path": "models/bell_single_round_q001/d9.pt",
+        "epoch": 8,
+        "input_shape": [
+          8,
+          1,
+          10,
+          10
+        ],
+        "finite_logits": true
+      },
+      {
+        "path": "models/mbqc_noisy_readout_film/d9.pt",
+        "epoch": 3,
+        "input_shape": [
+          8,
+          1,
+          8,
+          8,
+          9
+        ],
+        "finite_logits": true
+      }
+    ]
+  },
+  "plotting": {
+    "figures": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "all_rendered": true,
+    "contact_sheet_reviewed": true,
+    "scope": "Quantitative panels only for Figs 1\u20134; full numerical figures 5\u20138."
+  },
+  "bundle_check": {
+    "packaged_files": 234,
+    "evaluation_members": 5981,
+    "sha256_matches": true,
+    "manuscript_sources_excluded": true
+  },
+  "bell_d_round_gain_check": {
+    "passed": true,
+    "gains_at_50_percent": [
+      27.08613022,
+      36.00021456,
+      41.08463897
+    ],
+    "rounded_plotted_gains": [
+      27.1,
+      36.0,
+      41.1
+    ]
+  },
+  "training_checks": [
+    {
+      "step": "bell_generate_1",
+      "command": [
+        "python",
+        "${REPO}/code/research/logical_bell_stim/offline/generate_offline_data.py",
+        "-d",
+        "5",
+        "--p-bell",
+        ".1",
+        "-q",
+        ".1",
+        "--shots",
+        "32",
+        "--frame-probs",
+        "1,0,0,0",
+        "--seed",
+        "1",
+        "--output-dir",
+        "${SMOKE_OUTPUT}/bell_raw"
+      ],
+      "returncode": 0,
+      "seconds": 0.24
+    },
+    {
+      "step": "bell_generate_2",
+      "command": [
+        "python",
+        "${REPO}/code/research/logical_bell_stim/offline/generate_offline_data.py",
+        "-d",
+        "5",
+        "--p-bell",
+        ".1",
+        "-q",
+        ".1",
+        "--shots",
+        "32",
+        "--frame-probs",
+        "1,0,0,0",
+        "--seed",
+        "2",
+        "--output-dir",
+        "${SMOKE_OUTPUT}/bell_raw"
+      ],
+      "returncode": 0,
+      "seconds": 0.14
+    },
+    {
+      "step": "bell_generate_3",
+      "command": [
+        "python",
+        "${REPO}/code/research/logical_bell_stim/offline/generate_offline_data.py",
+        "-d",
+        "5",
+        "--p-bell",
+        ".1",
+        "-q",
+        ".1",
+        "--shots",
+        "32",
+        "--frame-probs",
+        "1,0,0,0",
+        "--seed",
+        "3",
+        "--output-dir",
+        "${SMOKE_OUTPUT}/bell_raw"
+      ],
+      "returncode": 0,
+      "seconds": 0.13
+    },
+    {
+      "step": "bell_generate_4",
+      "command": [
+        "python",
+        "${REPO}/code/research/logical_bell_stim/offline/generate_offline_data.py",
+        "-d",
+        "5",
+        "--p-bell",
+        ".1",
+        "-q",
+        ".1",
+        "--shots",
+        "32",
+        "--frame-probs",
+        "1,0,0,0",
+        "--seed",
+        "4",
+        "--output-dir",
+        "${SMOKE_OUTPUT}/bell_raw"
+      ],
+      "returncode": 0,
+      "seconds": 0.13
+    },
+    {
+      "step": "bell_reference_train",
+      "command": [
+        "python",
+        "${REPO}/code/research/logical_bell_stim/offline/train.py",
+        "${SMOKE_OUTPUT}/bell_raw/bell_offline_d5_pbell0.1_q0.1_pro0_shots32_seed1.npz",
+        "--val-data",
+        "${SMOKE_OUTPUT}/bell_raw/bell_offline_d5_pbell0.1_q0.1_pro0_shots32_seed2.npz",
+        "--input-repr",
+        "even2",
+        "--output",
+        "${SMOKE_OUTPUT}/bell_reference.pt",
+        "--epochs",
+        "1",
+        "--batch-size",
+        "8",
+        "--hidden-channels",
+        "128",
+        "--depth",
+        "6",
+        "--head-hidden-layers",
+        "2",
+        "--head-hidden-channels",
+        "256",
+        "--head-norm",
+        "--device",
+        "cpu",
+        "--amp",
+        "off",
+        "--num-workers",
+        "0"
+      ],
+      "returncode": 0,
+      "seconds": 2.43
+    },
+    {
+      "step": "bell_relabel",
+      "command": [
+        "python",
+        "${REPO}/code/research/logical_bell_stim/online/generate_online_data.py",
+        "${SMOKE_OUTPUT}/bell_reference.pt",
+        "${SMOKE_OUTPUT}/bell_raw/bell_offline_d5_pbell0.1_q0.1_pro0_shots32_seed3.npz",
+        "${SMOKE_OUTPUT}/bell_raw/bell_offline_d5_pbell0.1_q0.1_pro0_shots32_seed4.npz",
+        "--output-dir",
+        "${SMOKE_OUTPUT}/bell_labeled",
+        "--device",
+        "cpu",
+        "--batch-size",
+        "8"
+      ],
+      "returncode": 0,
+      "seconds": 0.86
+    },
+    {
+      "step": "bell_online_train",
+      "command": [
+        "python",
+        "${REPO}/code/research/logical_bell_stim/online/train.py",
+        "${SMOKE_OUTPUT}/bell_labeled/*.npz",
+        "--output",
+        "${SMOKE_OUTPUT}/bell_online.pt",
+        "--epochs",
+        "1",
+        "--batch-size",
+        "8",
+        "--hidden-channels",
+        "128",
+        "--depth",
+        "6",
+        "--head-hidden-layers",
+        "2",
+        "--head-hidden-channels",
+        "256",
+        "--head-norm",
+        "--device",
+        "cpu",
+        "--amp",
+        "off",
+        "--num-workers",
+        "0"
+      ],
+      "returncode": 0,
+      "seconds": 1.6
+    },
+    {
+      "step": "bell_d_round_generate",
+      "command": [
+        "python",
+        "${REPO}/code/research/logical_bell_stim/bell3d/generate_online_data.py",
+        "-d",
+        "5",
+        "--shots",
+        "32",
+        "--shots-per-file",
+        "16",
+        "--batch-size",
+        "16",
+        "--output-dir",
+        "${SMOKE_OUTPUT}/bell3d_raw"
+      ],
+      "returncode": 0,
+      "seconds": 0.43
+    },
+    {
+      "step": "bell_d_round_train",
+      "command": [
+        "python",
+        "${REPO}/code/research/logical_bell_stim/bell3d/train.py",
+        "${SMOKE_OUTPUT}/bell3d_raw/bell3d_online_d5_p0.025_q0.025_pd0.025_seed1_part000.npz",
+        "${SMOKE_OUTPUT}/bell3d_raw/bell3d_online_d5_p0.025_q0.025_pd0.025_seed1_part001.npz",
+        "--output",
+        "${SMOKE_OUTPUT}/bell3d.pt",
+        "--epochs",
+        "1",
+        "--batch-size",
+        "4",
+        "--device",
+        "cpu",
+        "--amp",
+        "off",
+        "--num-workers",
+        "0"
+      ],
+      "returncode": 0,
+      "seconds": 2.4
+    },
+    {
+      "step": "mbqc_noisy_generate",
+      "command": [
+        "python",
+        "${REPO}/code/research/20260824/gen_dataset.py",
+        "${SMOKE_OUTPUT}/mbqc_noisy",
+        "--distances",
+        "5",
+        "--shots",
+        "128",
+        "--shots-per-part",
+        "64",
+        "--workers",
+        "1",
+        "-p",
+        ".025",
+        "-q",
+        ".025",
+        "--p-readout",
+        "0.025"
+      ],
+      "returncode": 0,
+      "seconds": 0.99
+    },
+    {
+      "step": "mbqc_noisy_train",
+      "command": [
+        "python",
+        "${REPO}/code/research/20260824/train_attn.py",
+        "${SMOKE_OUTPUT}/mbqc_noisy/*.npz",
+        "--output",
+        "${SMOKE_OUTPUT}/mbqc_noisy.pt",
+        "--arch",
+        "st_attn",
+        "--n-heads",
+        "6",
+        "--head-hidden",
+        "192",
+        "--epochs",
+        "1",
+        "--batch-size",
+        "8",
+        "--balanced-bce",
+        "--drop-initial-layer",
+        "--drop-final-layer",
+        "--device",
+        "cpu",
+        "--amp",
+        "off",
+        "--num-workers",
+        "0"
+      ],
+      "returncode": 0,
+      "seconds": 2.48
+    },
+    {
+      "step": "mbqc_perfect_generate",
+      "command": [
+        "python",
+        "${REPO}/code/research/20260824/gen_dataset.py",
+        "${SMOKE_OUTPUT}/mbqc_perfect",
+        "--distances",
+        "5",
+        "--shots",
+        "128",
+        "--shots-per-part",
+        "64",
+        "--workers",
+        "1",
+        "-p",
+        ".025",
+        "-q",
+        ".025",
+        "--p-readout",
+        "0.0"
+      ],
+      "returncode": 0,
+      "seconds": 0.95
+    },
+    {
+      "step": "mbqc_perfect_train",
+      "command": [
+        "python",
+        "${REPO}/code/research/20260824/train_attn.py",
+        "${SMOKE_OUTPUT}/mbqc_perfect/*.npz",
+        "--output",
+        "${SMOKE_OUTPUT}/mbqc_perfect.pt",
+        "--arch",
+        "st_attn",
+        "--n-heads",
+        "6",
+        "--head-hidden",
+        "192",
+        "--epochs",
+        "1",
+        "--batch-size",
+        "8",
+        "--balanced-bce",
+        "--drop-initial-layer",
+        "--drop-final-layer",
+        "--device",
+        "cpu",
+        "--amp",
+        "off",
+        "--num-workers",
+        "0"
+      ],
+      "returncode": 0,
+      "seconds": 2.45
+    },
+    {
+      "step": "film_noisy_collect",
+      "command": [
+        "python",
+        "${REPO}/code/research/stratified_data/collect_labeled.py",
+        "--d",
+        "5",
+        "--p",
+        ".025",
+        "--ro",
+        "0.025",
+        "--n-correct",
+        "32",
+        "--n-wrong",
+        "8",
+        "--shots",
+        "4096",
+        "--batch",
+        "256",
+        "--seed",
+        "201",
+        "--out",
+        "${SMOKE_OUTPUT}/collect_noisy/task_201.npz"
+      ],
+      "returncode": 0,
+      "seconds": 0.45
+    },
+    {
+      "step": "film_noisy_merge",
+      "command": [
+        "python",
+        "${REPO}/code/research/stratified_data/merge_labeled.py",
+        "--cell-dir",
+        "${SMOKE_OUTPUT}/collect_noisy",
+        "--out-dir",
+        "${SMOKE_OUTPUT}/mixed_noisy",
+        "--shard-shots",
+        "20"
+      ],
+      "returncode": 0,
+      "seconds": 0.09
+    },
+    {
+      "step": "film_noisy_train",
+      "command": [
+        "python",
+        "${REPO}/code/research/mixing-p-training/train_film.py",
+        "--d",
+        "5",
+        "--data-dir",
+        "${SMOKE_OUTPUT}/mixed_noisy",
+        "--p-train",
+        ".025",
+        "--init-ckpt",
+        "${SMOKE_OUTPUT}/mbqc_noisy.pt",
+        "--output",
+        "${SMOKE_OUTPUT}/film_noisy.pt",
+        "--epochs",
+        "1",
+        "--batch-per-cell",
+        "4",
+        "--max-steps",
+        "1",
+        "--val-max-batches",
+        "1",
+        "--device",
+        "cpu",
+        "--amp",
+        "off"
+      ],
+      "returncode": 0,
+      "seconds": 1.7
+    },
+    {
+      "step": "film_perfect_collect",
+      "command": [
+        "python",
+        "${REPO}/code/research/stratified_data/collect_labeled.py",
+        "--d",
+        "5",
+        "--p",
+        ".025",
+        "--ro",
+        "0.0",
+        "--n-correct",
+        "32",
+        "--n-wrong",
+        "8",
+        "--shots",
+        "4096",
+        "--batch",
+        "256",
+        "--seed",
+        "201",
+        "--out",
+        "${SMOKE_OUTPUT}/collect_perfect/task_201.npz"
+      ],
+      "returncode": 0,
+      "seconds": 0.44
+    },
+    {
+      "step": "film_perfect_merge",
+      "command": [
+        "python",
+        "${REPO}/code/research/stratified_data/merge_labeled.py",
+        "--cell-dir",
+        "${SMOKE_OUTPUT}/collect_perfect",
+        "--out-dir",
+        "${SMOKE_OUTPUT}/mixed_perfect",
+        "--shard-shots",
+        "20"
+      ],
+      "returncode": 0,
+      "seconds": 0.09
+    },
+    {
+      "step": "film_perfect_train",
+      "command": [
+        "python",
+        "${REPO}/code/research/mixing-p-training/train_film.py",
+        "--d",
+        "5",
+        "--data-dir",
+        "${SMOKE_OUTPUT}/mixed_perfect",
+        "--p-train",
+        ".025",
+        "--init-ckpt",
+        "${SMOKE_OUTPUT}/mbqc_perfect.pt",
+        "--output",
+        "${SMOKE_OUTPUT}/film_perfect.pt",
+        "--epochs",
+        "1",
+        "--batch-per-cell",
+        "4",
+        "--max-steps",
+        "1",
+        "--val-max-batches",
+        "1",
+        "--device",
+        "cpu",
+        "--amp",
+        "off"
+      ],
+      "returncode": 0,
+      "seconds": 2.01
+    }
+  ]
+}

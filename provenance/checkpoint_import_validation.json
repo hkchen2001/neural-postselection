@@ -1,0 +1,16 @@
+{
+  "archive_sha256": "127151e4e0a27a7b21268ed71cd1b6ae3f404e00c89ee66a02ac2f49179ee718",
+  "files_imported": 23,
+  "all_export_hashes_match": true,
+  "all_export_configs_and_epochs_match": true,
+  "matching_available_evaluation_epochs": 12,
+  "epoch_mismatches": [
+    {
+      "path": "models/bell_d_round/d9_epoch6.pt",
+      "stored_epoch": 6,
+      "evaluated_epochs": [
+        4
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "placements": [
+    {
+      "part": "a",
+      "scale": 0.9807692307692308,
+      "x_inches": 0.045,
+      "y_inches": 1.55
+    },
+    {
+      "part": "b",
+      "scale": 0.9807692307692308,
+      "x_inches": 0.045,
+      "y_inches": 0.65
+    }
+  ],
+  "sources": {
+    "manuscript/figures/candidates/section3_four_panels_v2/data_panels.pdf": "35c620196e4975a36c45fda9ae657635b8bd5f398c49448abe139595263d9330",
+    "manuscript/figures/figure_leftcol_a_v3.pdf": "c54566aaa33dd71395c0c793c62999d9db45e2d07f841f6b2d8f3ba001135d9e",
+    "manuscript/figures/figure_leftcol_b_v3.pdf": "ef1b26048ced93ff875c228e0a5331f8feb5f60354248d00136de664a23373a1"
+  },
+  "data_processing_changes": false
+}

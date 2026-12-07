@@ -1,0 +1,330 @@
+{
+  "date": "2026-12-07",
+  "method": "Copied only files eligible for Git publication to a separate directory, excluding ignored caches and outputs; ran without PYTHONPATH or the original project tree in source imports. Used the validated Python 3.11 environment.",
+  "dependency_check": "pip check: no broken requirements",
+  "checks": [
+    {
+      "check": "bundle",
+      "command": [
+        "scripts/verify_bundle.py"
+      ],
+      "returncode": 0,
+      "seconds": 0.68
+    },
+    {
+      "check": "plots",
+      "command": [
+        "scripts/plot_saved_panels.py"
+      ],
+      "returncode": 0,
+      "seconds": 15.85
+    },
+    {
+      "check": "pretrained",
+      "command": [
+        "scripts/check_pretrained.py"
+      ],
+      "returncode": 0,
+      "seconds": 9.12
+    },
+    {
+      "check": "training_smoke",
+      "command": [
+        "scripts/smoke_pipeline.py",
+        "--output",
+        "outputs/smoke"
+      ],
+      "returncode": 0,
+      "seconds": 18.17
+    },
+    {
+      "check": "documented_dataset",
+      "command": [
+        "code/research/20260824/gen_dataset.py",
+        "outputs/data/noisy",
+        "--distances",
+        "5",
+        "--shots",
+        "1024",
+        "--shots-per-part",
+        "256",
+        "--workers",
+        "1",
+        "-p",
+        "0.025",
+        "-q",
+        "0.025",
+        "--p-readout",
+        "0.025"
+      ],
+      "returncode": 0,
+      "seconds": 1.47
+    },
+    {
+      "check": "documented_training",
+      "command": [
+        "code/research/20260824/train_attn.py",
+        "outputs/data/noisy/*.npz",
+        "--output",
+        "outputs/models/noisy_d5.pt",
+        "--arch",
+        "st_attn",
+        "--n-heads",
+        "6",
+        "--head-hidden",
+        "192",
+        "--epochs",
+        "4",
+        "--batch-size",
+        "16",
+        "--balanced-bce",
+        "--drop-initial-layer",
+        "--drop-final-layer",
+        "--device",
+        "cpu",
+        "--amp",
+        "off",
+        "--num-workers",
+        "0"
+      ],
+      "returncode": 0,
+      "seconds": 30.67
+    },
+    {
+      "check": "documented_film_memory",
+      "command": [
+        "code/research/20260922/MBQC/chain_film.py"
+      ],
+      "environment": {
+        "DISTANCE": "5",
+        "P": ".025",
+        "N_CAL": "32",
+        "N_BLOCKS_TOTAL": "100",
+        "BATCH": "8",
+        "CHAIN_BATCH": "10",
+        "ACCS": "1.0,0.5",
+        "TIE_BREAK": "1",
+        "MAX_CHAINS": "10",
+        "CKPT": "${REPO}/models/mbqc_noisy_readout_film/d5.pt",
+        "OUT": "${REPO}/outputs/documented_film_memory.npz"
+      },
+      "returncode": 0,
+      "seconds": 3.78
+    },
+    {
+      "check": "perfect_film_memory",
+      "command": [
+        "code/research/20260919/MBQC/chain_film.py"
+      ],
+      "environment": {
+        "DISTANCE": "5",
+        "P": ".025",
+        "N_CAL": "32",
+        "N_BLOCKS_TOTAL": "100",
+        "BATCH": "8",
+        "CHAIN_BATCH": "10",
+        "ACCS": "1.0,0.5",
+        "TIE_BREAK": "1",
+        "MAX_CHAINS": "10",
+        "CKPT": "${REPO}/models/mbqc_perfect_readout_film/d5.pt",
+        "OUT": "${REPO}/outputs/perfect_film_memory.npz"
+      },
+      "returncode": 0,
+      "seconds": 3.1
+    },
+    {
+      "check": "single_rate_memory",
+      "command": [
+        "code/research/20260831/MBQC/postselect_chain.py"
+      ],
+      "environment": {
+        "DISTANCE": "5",
+        "P": ".025",
+        "N_CAL": "32",
+        "N_BLOCKS_TOTAL": "100",
+        "BATCH": "8",
+        "CHAIN_BATCH": "10",
+        "ACCS": "1.0,0.5",
+        "TIE_BREAK": "1",
+        "MAX_CHAINS": "10",
+        "CKPT": "${REPO}/models/mbqc_single_rate_noisy_readout/d5.pt",
+        "OUT": "${REPO}/outputs/single_rate_memory.npz"
+      },
+      "returncode": 0,
+      "seconds": 3.05
+    },
+    {
+      "check": "string_splitting",
+      "command": [
+        "code/research/20260831/MBQC/postselect_chain.py"
+      ],
+      "environment": {
+        "DISTANCE": "5",
+        "P": ".025",
+        "N_CAL": "16",
+        "N_BLOCKS_TOTAL": "40",
+        "BATCH": "8",
+        "CHAIN_BATCH": "10",
+        "ACCS": "1.0,0.5",
+        "TIE_BREAK": "1",
+        "MAX_CHAINS": "10",
+        "SCORER": "pg",
+        "PG_METHOD": "recursive_shadow_estimation",
+        "PG_MAX_DEPTH": "3",
+        "OUT": "${REPO}/outputs/string_splitting.npz"
+      },
+      "returncode": 0,
+      "seconds": 3.32
+    },
+    {
+      "check": "bell_single_round",
+      "command": [
+        "scripts/evaluate_bell.py",
+        "--family",
+        "single-round",
+        "--distance",
+        "5",
+        "--p",
+        ".02",
+        "--shots",
+        "32",
+        "--batch-size",
+        "8",
+        "--output",
+        "outputs/bell_single.npz"
+      ],
+      "environment": {},
+      "returncode": 0,
+      "seconds": 0.88
+    },
+    {
+      "check": "bell_d_round",
+      "command": [
+        "code/research/20260718/postselect_bell3d_stream.py"
+      ],
+      "environment": {
+        "DISTANCE": "5",
+        "P": ".025",
+        "CKPT": "${REPO}/models/bell_d_round/d5.pt",
+        "SHOTS": "32",
+        "CHUNK_SHOTS": "16",
+        "BATCH_SIZE": "8",
+        "OUTPUT": "${REPO}/outputs/bell_d_round.npz",
+        "DUMP_SHOTS": "0",
+        "DUMP_PATH": "${REPO}/outputs/no_dump.npz"
+      },
+      "returncode": 0,
+      "seconds": 1.04
+    },
+    {
+      "check": "pooled_teleport",
+      "command": [
+        "code/research/20260720/run_pooled_teleport.py"
+      ],
+      "environment": {
+        "DISTANCE": "5",
+        "P": ".01",
+        "CKPT": "${REPO}/models/bell_single_round/d5.pt",
+        "SHOTS_MIN": "8",
+        "SHOTS_MAX": "8",
+        "MIN_WRONG": "1",
+        "CHUNK": "8",
+        "BATCH_SIZE": "8",
+        "CAL_PATTERNS": "16",
+        "TARGETS": ".5",
+        "GATES": "nn,count",
+        "OUT_DIR": "${REPO}/outputs/pooled",
+        "OUTPUT": "${REPO}/outputs/pooled/result.npz",
+        "RESP_CACHE": "${REPO}/outputs/pooled/responses.npz"
+      },
+      "returncode": 0,
+      "seconds": 5.41
+    }
+  ],
+  "additional_bell_q001_check": {
+    "distance": 5,
+    "shots": 32,
+    "batch_size": 8,
+    "returncode": 0
+  },
+  "limitations": [
+    "Small interface checks do not establish production-scale statistical agreement.",
+    "The d=9 d-round supplied checkpoint is epoch 6, not the evaluated epoch 4.",
+    "Numerical panels render automatically; full manual schematic/composite layouts are supplied as accepted PDFs."
+  ],
+  "publication_cleanup_recheck": {
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "python": "Python 3.11.6",
+    "checks": [
+      {
+        "check": "bundle",
+        "returncode": 0,
+        "seconds": 0.71
+      },
+      {
+        "check": "plots",
+        "returncode": 0,
+        "seconds": 2.82
+      },
+      {
+        "check": "pretrained",
+        "returncode": 0,
+        "seconds": 9.25
+      },
+      {
+        "check": "training_smoke",
+        "returncode": 0,
+        "seconds": 19.02
+      },
+      {
+        "check": "documented_dataset",
+        "returncode": 0,
+        "seconds": 1.24
+      },
+      {
+        "check": "documented_training",
+        "returncode": 0,
+        "seconds": 31.42
+      },
+      {
+        "check": "documented_film_memory",
+        "returncode": 0,
+        "seconds": 3.64
+      },
+      {
+        "check": "perfect_film_memory",
+        "returncode": 0,
+        "seconds": 3.5
+      },
+      {
+        "check": "single_rate_memory",
+        "returncode": 0,
+        "seconds": 3.13
+      },
+      {
+        "check": "string_splitting",
+        "returncode": 0,
+        "seconds": 3.35
+      },
+      {
+        "check": "bell_single_round",
+        "returncode": 0,
+        "seconds": 0.92
+      },
+      {
+        "check": "bell_d_round",
+        "returncode": 0,
+        "seconds": 1.15
+      },
+      {
+        "check": "pooled_teleport",
+        "returncode": 0,
+        "seconds": 5.34
+      }
+    ],
+    "date": "2026-12-07",
+    "scope": "Publication-only copy; existing Python 3.11 environment on macOS, not a fresh dependency installation. All documented input/output paths explicitly configured. No paper-scale runs.",
+    "privacy": "Removed email notification directives from 16 SLURM files; no removed personal address found in publication files or evaluation archive members.",
+    "help_checks": "16 environment-configured entry points exit successfully on --help before imports, without site packages or configuration."
+  }
+}

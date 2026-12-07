@@ -1,0 +1,50 @@
+{
+  "d": 7,
+  "p": 0.02,
+  "rounds": 70,
+  "n_blocks": 10,
+  "n_chains": 500000,
+  "n_wrong": 1945,
+  "chain_ler": 0.00389,
+  "low95": 0.0037193393035598464,
+  "high95": 0.004066448294761761,
+  "seed": 261028010,
+  "fixed_shots": 500000,
+  "status": "complete",
+  "seconds": 5.515711707994342,
+  "validation": {
+    "retained_fault_mechanisms": 935,
+    "single_faults_tested": 935,
+    "single_fault_failures": 0,
+    "dem_geometry_exact": true,
+    "noisy_detector_layers": [
+      0,
+      7,
+      14,
+      21,
+      28,
+      35,
+      42,
+      49,
+      56,
+      63,
+      70
+    ],
+    "visible_layers_have_no_fault_support": true
+  },
+  "noise": "all block-internal data faults and ALL check-measurement faults removed; initial plus nine seam data layers and final readout data errors retained at p",
+  "decoder": "unchanged nominal full-chain MWPM: p=q=p_readout=p",
+  "uncertainty": "95% Clopper-Pearson; fixed predetermined shot count",
+  "versions": {
+    "stim": "1.15.0",
+    "pymatching": "2.3.1",
+    "numpy": "2.3.4"
+  },
+  "source_sha256": {
+    "manuscript/figures/scripts/run_clean_bulk_chain.py": "5fee8254937a43a454ffd7852010b2a326d7150cc1f3f2827ab24c1c3121b761",
+    "EA_partial_gap_estimation/20260824/build_circuit.py": "57bd062231416d86617129c4646df229412314618e08f267d91bb717999ccbeb",
+    "EA_partial_gap_estimation/logical_0_preparation/logical_zero_surface_code.py": "bb7b47cc6f94ac42e12c5fae9dfbb9e9a19ae185b1156dc434785ff70c257b4d"
+  },
+  "nominal_dem_sha256": "0d21ad7f5cda210165a73b6ea4c9e82e70340639dbe7c83a5f4ab82f2f6da0ff",
+  "clean_circuit_sha256": "b31f3043da2303e29c087987d9d5c68b1a806032fcc61b4e4e5b9cbebbb48fe7"
+}

@@ -1,0 +1,22 @@
+{
+  "input": "/Users/hongkunchen/Desktop/project/online-NN-postselector/manuscript/figures/candidates/mbqc_gain_errors_20261026/chain_counts.csv",
+  "input_sha256": "31fae1018ad499b7dcf44fdf74a4ffb6a592df0d43e94ada2949d15ec0f28199",
+  "source_provenance": {
+    "source_archives": {
+      "/Users/hongkunchen/Desktop/project/online-NN-postselector/EA_partial_gap_estimation/paper_dataset.tar.gz": "f4000e2f3dc780eda7d837d1511234c9f5b99569a8796bf09eb3e967b519128b",
+      "/Users/hongkunchen/Desktop/project/online-NN-postselector/EA_partial_gap_estimation/mbqc_p005_topup.tar.gz": "e41051120fc96dd52c328b0163f34f261d2390dccb46c2eea2e42a1559ed1ccd"
+    },
+    "overlay": "Replace complete (pgs,d7), (pgs,d9), (nn,d9) p=.005 streams with independently repooled top-up; no double counting.",
+    "verified_topup_tallies": {
+      "('nn', 9)": 17,
+      "('pgs', 7)": 84,
+      "('pgs', 9)": 3300
+    },
+    "intervals": "Conservative nominal 95% ratio bounds: divide opposing endpoints of 97.5% Clopper-Pearson marginal intervals (Bonferroni). Assumes binomial chain counts; does not require independence between the two rates. Not simultaneous across plotted points; not sequential-stopping adjusted.",
+    "notes": "Full 10-block chain LER. Own-method unselected baseline. Acceptance cuts share samples, not independent replicates. Connecting lines are guides only. Does not include training/calibration variation or resolve scorer implementation audit. Original accepted figures untouched.",
+    "command": "python manuscript/figures/scripts/plot_latest_gain_errors.py"
+  },
+  "formula": "R=x/y; sigma_R=R*sqrt((1-x)/k_x+(1-y)/k_y). Binomial plug-in marginal variances; covariance set to zero.",
+  "caveats": "Zero covariance is an approximation, not established for paired/shared simulation samples, especially baseline/selected ratios. Full delta variance includes -2*Cov(x,y)/(x*y) inside relative variance. Aggregate counts do not identify this covariance. Cuts are not independent replicates. 1.96 sigma is approximate pointwise 95%, not exact or stopping-adjusted. No calibration/training or implementation uncertainty.",
+  "preserved": "Identical point estimates, data, acceptance, colors, line styles, markers, axis limits. Only uncertainty prescription changes. Accepted figures untouched."
+}

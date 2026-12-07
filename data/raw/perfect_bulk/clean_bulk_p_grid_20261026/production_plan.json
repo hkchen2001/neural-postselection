@@ -1,0 +1,109 @@
+{
+  "created_utc": "2026-10-26T17:54:10.247369+00:00",
+  "fixed_production_jobs": [
+    {
+      "d": 9,
+      "p": 0.01,
+      "shots": 10000000,
+      "seed": 261028001,
+      "name": "d9_p0p01_s261028001"
+    },
+    {
+      "d": 9,
+      "p": 0.01,
+      "shots": 10000000,
+      "seed": 261028002,
+      "name": "d9_p0p01_s261028002"
+    },
+    {
+      "d": 9,
+      "p": 0.01,
+      "shots": 10000000,
+      "seed": 261028003,
+      "name": "d9_p0p01_s261028003"
+    },
+    {
+      "d": 9,
+      "p": 0.01,
+      "shots": 10000000,
+      "seed": 261028004,
+      "name": "d9_p0p01_s261028004"
+    },
+    {
+      "d": 9,
+      "p": 0.01,
+      "shots": 10000000,
+      "seed": 261028005,
+      "name": "d9_p0p01_s261028005"
+    },
+    {
+      "d": 9,
+      "p": 0.01,
+      "shots": 10000000,
+      "seed": 261028006,
+      "name": "d9_p0p01_s261028006"
+    },
+    {
+      "d": 7,
+      "p": 0.01,
+      "shots": 5000000,
+      "seed": 261028007,
+      "name": "d7_p0p01_s261028007"
+    },
+    {
+      "d": 5,
+      "p": 0.01,
+      "shots": 1000000,
+      "seed": 261028008,
+      "name": "d5_p0p01_s261028008"
+    },
+    {
+      "d": 9,
+      "p": 0.02,
+      "shots": 2000000,
+      "seed": 261028009,
+      "name": "d9_p0p02_s261028009"
+    },
+    {
+      "d": 7,
+      "p": 0.02,
+      "shots": 500000,
+      "seed": 261028010,
+      "name": "d7_p0p02_s261028010"
+    },
+    {
+      "d": 5,
+      "p": 0.02,
+      "shots": 200000,
+      "seed": 261028011,
+      "name": "d5_p0p02_s261028011"
+    },
+    {
+      "d": 9,
+      "p": 0.025,
+      "shots": 1000000,
+      "seed": 261028012,
+      "name": "d9_p0p025_s261028012"
+    },
+    {
+      "d": 7,
+      "p": 0.025,
+      "shots": 200000,
+      "seed": 261028013,
+      "name": "d7_p0p025_s261028013"
+    },
+    {
+      "d": 5,
+      "p": 0.025,
+      "shots": 100000,
+      "seed": 261028014,
+      "name": "d5_p0p025_s261028014"
+    }
+  ],
+  "max_workers": 4,
+  "reused_p005_plan": "output/clean_bulk_chain_confirmation_20261026/production_plan.json",
+  "worker_sha256": "5fee8254937a43a454ffd7852010b2a326d7150cc1f3f2827ab24c1c3121b761",
+  "construction": "Same ten-block 10d-round chain. Bulk data faults and ALL check-measurement faults zero; 11 boundary-data layers retain probability p.",
+  "decoder": "Original full-chain nominal MWPM at each p=q=p_readout; unchanged between selected, unselected and ideal-resource controls at that p.",
+  "pooling": "Sum independent fixed-budget counts within each (d,p); reuse only confirmation-plan p=.005 seeds. Never include pilot, smoke or decoder-challenge runs."
+}

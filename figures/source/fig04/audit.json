@@ -1,0 +1,110 @@
+{
+  "status": "Layout candidate; Bell-preparation circuit artwork pending",
+  "acceptance": 0.5,
+  "gain_source": "manuscript/figures/candidates/gain_assembly_v1/plotted_values.csv",
+  "histogram_source": "EA_partial_gap_estimation/paper_dataset.tar.gz",
+  "input_sha256": {
+    "plotted_values.csv": "5c4a2c6c2e03dc43fadda713768546ccd54948a6ad6143a2e85cbc342697ba89",
+    "paper_dataset.tar.gz": "f4000e2f3dc780eda7d837d1511234c9f5b99569a8796bf09eb3e967b519128b"
+  },
+  "changes": "Gains unchanged; added g=1 reference on log axes. Distribution replaced with matching p=q=.1 counts; no smoothing or fit.",
+  "gain_processing": "Existing selected-LER interpolation and approximate 95% counting intervals retained.",
+  "gain_display": "Upper: prior d=11,p=.02 exclusion retained. Lower: d=5,7,9 only.",
+  "distribution_processing": "Differences of cumulative counts; combine pairs of native 0.1 bins. Sign assigned from correctness; all raw logits nonnegative. No smoothing or positive-bin exclusions. Zeros break lines on log axes.",
+  "distribution_audit": [
+    {
+      "d": 5,
+      "samples": 10000000,
+      "correct": 9318769,
+      "source": "paper_dataset/B/20260704/results/d5_online_postsel.npz",
+      "sha256": "817aaaad25730d65e4fa9fa6b1a42fa7b4e3d009f115f88bc03db4d5b02abf66",
+      "metadata": {
+        "agree_rate": 0.9318769,
+        "baseline_error": 0.06812309999999999,
+        "checkpoint": "/scratch/gpfs/SARANGG/hc3285/logical_bell_stim/20260703/online_models/d5_bell_online.pt",
+        "distance": 5,
+        "eval_files_mode": "val",
+        "format_note": "Online-gate log-odds postselection sweep over the held-out val split of 20260702_online. y_correct=offline_agree; baseline_error is the offline decoder's raw error, postselected_error its error on the accepted subset. Tally only, no shots stored.",
+        "logit_grid": [
+          -15.0,
+          25.0,
+          401
+        ],
+        "n_thresholds": 401,
+        "n_total_evaluated": 10000000,
+        "n_val_files": 20,
+        "target": "offline_agree (1 = offline even2 decoder correct on this shot)",
+        "threshold_space": "logit (log-odds offline-decoder-correct); thresholds[]=sigmoid(logit_thresholds[])",
+        "train_best_loss": 0.23367443101277352,
+        "train_epoch": 8,
+        "val_fraction": 0.1
+      },
+      "integral": 1.0,
+      "negative_raw_logits": 0,
+      "omitted_mass": 0
+    },
+    {
+      "d": 7,
+      "samples": 10000000,
+      "correct": 9554473,
+      "source": "paper_dataset/B/20260704/results/d7_online_postsel.npz",
+      "sha256": "1e169c1635235a495fa5225f7c4093073b20684870b810972160a48f9e026f24",
+      "metadata": {
+        "agree_rate": 0.9554473,
+        "baseline_error": 0.0445527,
+        "checkpoint": "/scratch/gpfs/SARANGG/hc3285/logical_bell_stim/20260703/online_models/d7_bell_online.pt",
+        "distance": 7,
+        "eval_files_mode": "val",
+        "format_note": "Online-gate log-odds postselection sweep over the held-out val split of 20260702_online. y_correct=offline_agree; baseline_error is the offline decoder's raw error, postselected_error its error on the accepted subset. Tally only, no shots stored.",
+        "logit_grid": [
+          -15.0,
+          25.0,
+          401
+        ],
+        "n_thresholds": 401,
+        "n_total_evaluated": 10000000,
+        "n_val_files": 20,
+        "target": "offline_agree (1 = offline even2 decoder correct on this shot)",
+        "threshold_space": "logit (log-odds offline-decoder-correct); thresholds[]=sigmoid(logit_thresholds[])",
+        "train_best_loss": 0.1731017147717476,
+        "train_epoch": 2,
+        "val_fraction": 0.1
+      },
+      "integral": 1.0,
+      "negative_raw_logits": 0,
+      "omitted_mass": 0
+    },
+    {
+      "d": 9,
+      "samples": 10000000,
+      "correct": 9710961,
+      "source": "paper_dataset/B/20260704/results/d9_online_postsel.npz",
+      "sha256": "785c7326586dda8525833c80cbbaa35bde1dce30cc7da43258d7d7ab6a330062",
+      "metadata": {
+        "agree_rate": 0.9710961,
+        "baseline_error": 0.028903899999999982,
+        "checkpoint": "/scratch/gpfs/SARANGG/hc3285/logical_bell_stim/20260703/online_models/d9_bell_online.pt",
+        "distance": 9,
+        "eval_files_mode": "val",
+        "format_note": "Online-gate log-odds postselection sweep over the held-out val split of 20260702_online. y_correct=offline_agree; baseline_error is the offline decoder's raw error, postselected_error its error on the accepted subset. Tally only, no shots stored.",
+        "logit_grid": [
+          -15.0,
+          25.0,
+          401
+        ],
+        "n_thresholds": 401,
+        "n_total_evaluated": 10000000,
+        "n_val_files": 20,
+        "target": "offline_agree (1 = offline even2 decoder correct on this shot)",
+        "threshold_space": "logit (log-odds offline-decoder-correct); thresholds[]=sigmoid(logit_thresholds[])",
+        "train_best_loss": 0.12513226036651134,
+        "train_epoch": 4,
+        "val_fraction": 0.1
+      },
+      "integral": 1.0,
+      "negative_raw_logits": 0,
+      "omitted_mass": 0
+    }
+  ],
+  "normalization": "Each raw histogram integrates to one."
+}

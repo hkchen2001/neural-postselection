@@ -1,0 +1,443 @@
+[
+  {
+    "archive": "paper_dataset.tar.gz",
+    "member": "paper_dataset/B/20260720/results_pooled/d5_N5_p0p005_pooled_teleport.npz",
+    "sha256": "f383f091bb435869786b7b63bae212a7ae38218b51604a8a8e3a513313891643",
+    "metadata": {
+      "checkpoint": "/scratch/gpfs/SARANGG/hc3285/logical_bell_stim/20260703/online_models/d5_bell_online.pt",
+      "ckpt_epoch": 8,
+      "distance": 5,
+      "method": "pooled two-stage (classical pair-noise sampling + probed XOR responses); decoder = nominal-noise DEM",
+      "min_wrong": 1000,
+      "n_teleport": 5,
+      "p_bell": 0.005,
+      "p_idle": 0.005,
+      "q": 0.005,
+      "seed": 1,
+      "shots_max": 100000000,
+      "shots_min": 10000000,
+      "taus": {
+        "count": {
+          "0.5": -0.721111612167487,
+          "0.7": -1.0351638401430867,
+          "0.9": -2.221839596658031
+        },
+        "nn": {
+          "0.5": 6.000000279229537,
+          "0.7": 5.812500238226679,
+          "0.9": 5.125000080494414
+        }
+      }
+    }
+  },
+  {
+    "archive": "teleport_trivial_pooled.tar.gz",
+    "member": "results_trivial_pooled/d5_N5_p0p005_trivial_pooled.npz",
+    "sha256": "e6f3cf43355f6e47f492704314a9e676f84e5761458c178ff2e6ef9938ea6941",
+    "metadata": {
+      "distance": 5,
+      "gate": "trivial = accept iff visible-layer joint-parity count == 0, every round",
+      "method": "pooled two-stage (classical pair-noise sampling + probed XOR responses); decoder = nominal-noise DEM",
+      "min_wrong": 500,
+      "n_teleport": 5,
+      "p_bell": 0.005,
+      "p_idle": 0.005,
+      "q": 0.005,
+      "seed": 1,
+      "shots_max": 30000000,
+      "shots_min": 1000000
+    }
+  },
+  {
+    "archive": "paper_dataset.tar.gz",
+    "member": "paper_dataset/B/20260720/results_pooled/d7_N7_p0p005_pooled_teleport.npz",
+    "sha256": "b6010a7a5ae5b86e4309ed16800e21085cad6054621404fdf379e89d17e2a90d",
+    "metadata": {
+      "checkpoint": "/scratch/gpfs/SARANGG/hc3285/logical_bell_stim/20260703/online_models/d7_bell_online.pt",
+      "ckpt_epoch": 2,
+      "distance": 7,
+      "method": "pooled two-stage (classical pair-noise sampling + probed XOR responses); decoder = nominal-noise DEM",
+      "min_wrong": 1000,
+      "n_teleport": 7,
+      "p_bell": 0.005,
+      "p_idle": 0.005,
+      "q": 0.005,
+      "seed": 1,
+      "shots_max": 100000000,
+      "shots_min": 10000000,
+      "taus": {
+        "count": {
+          "0.5": -1.0622143366801708,
+          "0.7": -1.8393081601104737,
+          "0.9": -3.50522160256433
+        },
+        "nn": {
+          "0.5": 6.1250009369033585,
+          "0.7": 6.093750536636248,
+          "0.9": 6.000000883513182
+        }
+      }
+    }
+  },
+  {
+    "archive": "teleport_trivial_pooled.tar.gz",
+    "member": "results_trivial_pooled/d7_N7_p0p005_trivial_pooled.npz",
+    "sha256": "3470222a542d99c8c6af89471bd406c6545e732be73252bef188edd3a279c9ac",
+    "metadata": {
+      "distance": 7,
+      "gate": "trivial = accept iff visible-layer joint-parity count == 0, every round",
+      "method": "pooled two-stage (classical pair-noise sampling + probed XOR responses); decoder = nominal-noise DEM",
+      "min_wrong": 500,
+      "n_teleport": 7,
+      "p_bell": 0.005,
+      "p_idle": 0.005,
+      "q": 0.005,
+      "seed": 1,
+      "shots_max": 30000000,
+      "shots_min": 1000000
+    }
+  },
+  {
+    "archive": "paper_dataset.tar.gz",
+    "member": "paper_dataset/B/20260720/results_pooled/d9_N9_p0p005_pooled_teleport.npz",
+    "sha256": "f2bbf924e7c03557df84de3644b92b2f1015a22166f846a6c9504bb9e41016fb",
+    "metadata": {
+      "checkpoint": "/scratch/gpfs/SARANGG/hc3285/logical_bell_stim/20260703/online_models/d9_bell_online.pt",
+      "ckpt_epoch": 4,
+      "distance": 9,
+      "method": "pooled two-stage (classical pair-noise sampling + probed XOR responses); decoder = nominal-noise DEM",
+      "min_wrong": 500,
+      "n_teleport": 9,
+      "p_bell": 0.005,
+      "p_idle": 0.005,
+      "q": 0.005,
+      "seed": 1,
+      "shots_max": 100000000,
+      "shots_min": 10000000,
+      "taus": {
+        "count": {
+          "0.5": -1.7695959429712491,
+          "0.7": -2.790286362672393,
+          "0.9": -4.805208524735821
+        },
+        "nn": {
+          "0.5": 6.4062505370653575,
+          "0.7": 6.406250303343402,
+          "0.9": 6.406250068262403
+        }
+      }
+    }
+  },
+  {
+    "archive": "teleport_trivial_pooled.tar.gz",
+    "member": "results_trivial_pooled/d9_N9_p0p005_trivial_pooled.npz",
+    "sha256": "9dcffe42bf4832600c22a763f081395368ce83835b2f3f4be88b252374af0f20",
+    "metadata": {
+      "distance": 9,
+      "gate": "trivial = accept iff visible-layer joint-parity count == 0, every round",
+      "method": "pooled two-stage (classical pair-noise sampling + probed XOR responses); decoder = nominal-noise DEM",
+      "min_wrong": 500,
+      "n_teleport": 9,
+      "p_bell": 0.005,
+      "p_idle": 0.005,
+      "q": 0.005,
+      "seed": 1,
+      "shots_max": 30000000,
+      "shots_min": 1000000
+    }
+  },
+  {
+    "archive": "paper_dataset.tar.gz",
+    "member": "paper_dataset/B/20260720/results_pooled/d5_N5_p0p01_pooled_teleport.npz",
+    "sha256": "8caa097776a4918a97dabfd3682960255b8f24bf042cc54ed845b090ed3a69e8",
+    "metadata": {
+      "checkpoint": "/scratch/gpfs/SARANGG/hc3285/logical_bell_stim/20260703/online_models/d5_bell_online.pt",
+      "ckpt_epoch": 8,
+      "distance": 5,
+      "method": "pooled two-stage (classical pair-noise sampling + probed XOR responses); decoder = nominal-noise DEM",
+      "min_wrong": 100,
+      "n_teleport": 5,
+      "p_bell": 0.01,
+      "p_idle": 0.01,
+      "q": 0.01,
+      "seed": 1,
+      "shots_max": 100000000,
+      "shots_min": 10000000,
+      "taus": {
+        "count": {
+          "0.5": -1.0635188173993042,
+          "0.7": -1.8106731572276469,
+          "0.9": -3.3297534866611818
+        },
+        "nn": {
+          "0.5": 5.7500008344564435,
+          "0.7": 5.250000682554786,
+          "0.9": 4.5937508150056345
+        }
+      }
+    }
+  },
+  {
+    "archive": "teleport_trivial_pooled.tar.gz",
+    "member": "results_trivial_pooled/d5_N5_p0p01_trivial_pooled.npz",
+    "sha256": "8b2aea5fad57b80ca34d3916e7bc7c918085f610368f7fb3e2ee67b48fb50cd0",
+    "metadata": {
+      "distance": 5,
+      "gate": "trivial = accept iff visible-layer joint-parity count == 0, every round",
+      "method": "pooled two-stage (classical pair-noise sampling + probed XOR responses); decoder = nominal-noise DEM",
+      "min_wrong": 500,
+      "n_teleport": 5,
+      "p_bell": 0.01,
+      "p_idle": 0.01,
+      "q": 0.01,
+      "seed": 1,
+      "shots_max": 30000000,
+      "shots_min": 1000000
+    }
+  },
+  {
+    "archive": "paper_dataset.tar.gz",
+    "member": "paper_dataset/B/20260720/results_pooled/d7_N7_p0p01_pooled_teleport.npz",
+    "sha256": "0186c91140da4c3854cad21579a4bbea9be9c859b14c5cc2291bc59e1a81a978",
+    "metadata": {
+      "checkpoint": "/scratch/gpfs/SARANGG/hc3285/logical_bell_stim/20260703/online_models/d7_bell_online.pt",
+      "ckpt_epoch": 2,
+      "distance": 7,
+      "method": "pooled two-stage (classical pair-noise sampling + probed XOR responses); decoder = nominal-noise DEM",
+      "min_wrong": 100,
+      "n_teleport": 7,
+      "p_bell": 0.01,
+      "p_idle": 0.01,
+      "q": 0.01,
+      "seed": 1,
+      "shots_max": 100000000,
+      "shots_min": 10000000,
+      "taus": {
+        "count": {
+          "0.5": -2.0651670152013506,
+          "0.7": -3.1638556733688024,
+          "0.9": -5.150609110702317
+        },
+        "nn": {
+          "0.5": 6.0937501196121175,
+          "0.7": 6.031250069244905,
+          "0.9": 5.843750014651662
+        }
+      }
+    }
+  },
+  {
+    "archive": "teleport_trivial_pooled.tar.gz",
+    "member": "results_trivial_pooled/d7_N7_p0p01_trivial_pooled.npz",
+    "sha256": "ffb1682e84e8333d93ff0e68279513551bcd98f2b86247e92c606bbebd1141ba",
+    "metadata": {
+      "distance": 7,
+      "gate": "trivial = accept iff visible-layer joint-parity count == 0, every round",
+      "method": "pooled two-stage (classical pair-noise sampling + probed XOR responses); decoder = nominal-noise DEM",
+      "min_wrong": 500,
+      "n_teleport": 7,
+      "p_bell": 0.01,
+      "p_idle": 0.01,
+      "q": 0.01,
+      "seed": 1,
+      "shots_max": 30000000,
+      "shots_min": 1000000
+    }
+  },
+  {
+    "archive": "paper_dataset.tar.gz",
+    "member": "paper_dataset/B/20260720/results_pooled/d9_N9_p0p01_pooled_teleport.npz",
+    "sha256": "77bcf4a6f35466e344be0c2c86fd01843deb443e070eeed97f7630a57066d710",
+    "metadata": {
+      "checkpoint": "/scratch/gpfs/SARANGG/hc3285/logical_bell_stim/20260703/online_models/d9_bell_online.pt",
+      "ckpt_epoch": 4,
+      "distance": 9,
+      "method": "pooled two-stage (classical pair-noise sampling + probed XOR responses); decoder = nominal-noise DEM",
+      "min_wrong": 100,
+      "n_teleport": 9,
+      "p_bell": 0.01,
+      "p_idle": 0.01,
+      "q": 0.01,
+      "seed": 1,
+      "shots_max": 100000000,
+      "shots_min": 10000000,
+      "taus": {
+        "count": {
+          "0.5": -3.4824325970973833,
+          "0.7": -4.897398213114257,
+          "0.9": -7.289477208225981
+        },
+        "nn": {
+          "0.5": 6.406250409395845,
+          "0.7": 6.406250127807236,
+          "0.9": 6.343750970548495
+        }
+      }
+    }
+  },
+  {
+    "archive": "teleport_trivial_pooled.tar.gz",
+    "member": "results_trivial_pooled/d9_N9_p0p01_trivial_pooled.npz",
+    "sha256": "aee6054181b1d0f382cc0b118dc502cb6a5194e89937111b90f89a120107fedc",
+    "metadata": {
+      "distance": 9,
+      "gate": "trivial = accept iff visible-layer joint-parity count == 0, every round",
+      "method": "pooled two-stage (classical pair-noise sampling + probed XOR responses); decoder = nominal-noise DEM",
+      "min_wrong": 500,
+      "n_teleport": 9,
+      "p_bell": 0.01,
+      "p_idle": 0.01,
+      "q": 0.01,
+      "seed": 1,
+      "shots_max": 30000000,
+      "shots_min": 1000000
+    }
+  },
+  {
+    "archive": "paper_dataset.tar.gz",
+    "member": "paper_dataset/B/20260720/results_pooled/d5_N5_p0p02_pooled_teleport.npz",
+    "sha256": "4844b10787d8da2cdd3c9e0a0fb2598da5c5a69998e61d318bdfa5775d07cdb8",
+    "metadata": {
+      "checkpoint": "/scratch/gpfs/SARANGG/hc3285/logical_bell_stim/20260703/online_models/d5_bell_online.pt",
+      "ckpt_epoch": 8,
+      "distance": 5,
+      "method": "pooled two-stage (classical pair-noise sampling + probed XOR responses); decoder = nominal-noise DEM",
+      "min_wrong": 100,
+      "n_teleport": 5,
+      "p_bell": 0.02,
+      "p_idle": 0.02,
+      "q": 0.02,
+      "seed": 1,
+      "shots_max": 100000000,
+      "shots_min": 10000000,
+      "taus": {
+        "count": {
+          "0.5": -2.0140073935922125,
+          "0.7": -3.0180078562842807,
+          "0.9": -4.831817918391399
+        },
+        "nn": {
+          "0.5": 5.187500048774664,
+          "0.7": 4.656250740232121,
+          "0.9": 3.843750813472748
+        }
+      }
+    }
+  },
+  {
+    "archive": "teleport_trivial_pooled.tar.gz",
+    "member": "results_trivial_pooled/d5_N5_p0p02_trivial_pooled.npz",
+    "sha256": "f9848d817c74cd44e1edb68e2fcf561bcc0aff8bf2e019c0e2c7ba71ece53eb3",
+    "metadata": {
+      "distance": 5,
+      "gate": "trivial = accept iff visible-layer joint-parity count == 0, every round",
+      "method": "pooled two-stage (classical pair-noise sampling + probed XOR responses); decoder = nominal-noise DEM",
+      "min_wrong": 500,
+      "n_teleport": 5,
+      "p_bell": 0.02,
+      "p_idle": 0.02,
+      "q": 0.02,
+      "seed": 1,
+      "shots_max": 30000000,
+      "shots_min": 1000000
+    }
+  },
+  {
+    "archive": "paper_dataset.tar.gz",
+    "member": "paper_dataset/B/20260720/results_pooled/d7_N7_p0p02_pooled_teleport.npz",
+    "sha256": "d702485bf34621dfb985f97853a24065946b53537948679d8e4c6f37a576995f",
+    "metadata": {
+      "checkpoint": "/scratch/gpfs/SARANGG/hc3285/logical_bell_stim/20260703/online_models/d7_bell_online.pt",
+      "ckpt_epoch": 2,
+      "distance": 7,
+      "method": "pooled two-stage (classical pair-noise sampling + probed XOR responses); decoder = nominal-noise DEM",
+      "min_wrong": 100,
+      "n_teleport": 7,
+      "p_bell": 0.02,
+      "p_idle": 0.02,
+      "q": 0.02,
+      "seed": 1,
+      "shots_max": 100000000,
+      "shots_min": 10000000,
+      "taus": {
+        "count": {
+          "0.5": -4.031093135826694,
+          "0.7": -5.485159163028252,
+          "0.9": -7.812256287064082
+        },
+        "nn": {
+          "0.5": 5.93750035606136,
+          "0.7": 5.750000632305348,
+          "0.9": 5.25000031240447
+        }
+      }
+    }
+  },
+  {
+    "archive": "teleport_trivial_pooled.tar.gz",
+    "member": "results_trivial_pooled/d7_N7_p0p02_trivial_pooled.npz",
+    "sha256": "2f87d3c455ab2d3fadc60858a7e35add0e18df2a5c39b28b96879ac8cc5d27f9",
+    "metadata": {
+      "distance": 7,
+      "gate": "trivial = accept iff visible-layer joint-parity count == 0, every round",
+      "method": "pooled two-stage (classical pair-noise sampling + probed XOR responses); decoder = nominal-noise DEM",
+      "min_wrong": 500,
+      "n_teleport": 7,
+      "p_bell": 0.02,
+      "p_idle": 0.02,
+      "q": 0.02,
+      "seed": 1,
+      "shots_max": 30000000,
+      "shots_min": 1000000
+    }
+  },
+  {
+    "archive": "paper_dataset.tar.gz",
+    "member": "paper_dataset/B/20260720/results_pooled/d9_N9_p0p02_pooled_teleport.npz",
+    "sha256": "5e4e7155a6ea53b325dcd043cc29cda457c25208297c8688b97c537e10e13907",
+    "metadata": {
+      "checkpoint": "/scratch/gpfs/SARANGG/hc3285/logical_bell_stim/20260703/online_models/d9_bell_online.pt",
+      "ckpt_epoch": 4,
+      "distance": 9,
+      "method": "pooled two-stage (classical pair-noise sampling + probed XOR responses); decoder = nominal-noise DEM",
+      "min_wrong": 100,
+      "n_teleport": 9,
+      "p_bell": 0.02,
+      "p_idle": 0.02,
+      "q": 0.02,
+      "seed": 1,
+      "shots_max": 100000000,
+      "shots_min": 10000000,
+      "taus": {
+        "count": {
+          "0.5": -6.707394001596944,
+          "0.7": -8.559517342423005,
+          "0.9": -11.507790131938089
+        },
+        "nn": {
+          "0.5": 6.375000141048481,
+          "0.7": 6.312500025783836,
+          "0.9": 6.062500837747089
+        }
+      }
+    }
+  },
+  {
+    "archive": "teleport_trivial_pooled.tar.gz",
+    "member": "results_trivial_pooled/d9_N9_p0p02_trivial_pooled.npz",
+    "sha256": "d12b44667fee2ceff48ec8b3881bf4da236d525d925b336183c629a8ec48c47d",
+    "metadata": {
+      "distance": 9,
+      "gate": "trivial = accept iff visible-layer joint-parity count == 0, every round",
+      "method": "pooled two-stage (classical pair-noise sampling + probed XOR responses); decoder = nominal-noise DEM",
+      "min_wrong": 500,
+      "n_teleport": 9,
+      "p_bell": 0.02,
+      "p_idle": 0.02,
+      "q": 0.02,
+      "seed": 1,
+      "shots_max": 30000000,
+      "shots_min": 1000000
+    }
+  }
+]

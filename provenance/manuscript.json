@@ -1,0 +1,14 @@
+{
+  "repository": "online-neural-postselection-manuscript",
+  "commit": "5a3e94d536541163b9c9520785734611658fa590",
+  "figures": {
+    "fig01": "figure1_overview_v1.pdf",
+    "fig02": "fig2.pdf",
+    "fig03": "teleportation_results.pdf",
+    "fig04": "fig4.pdf",
+    "fig05": "conditioning.pdf",
+    "fig06": "mbqc_acceptance_scan.pdf",
+    "fig07": "mbqc_transfer.pdf",
+    "fig08": "mbqc_readout_training.pdf"
+  }
+}

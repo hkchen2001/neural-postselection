@@ -1,0 +1,29 @@
+[
+  {
+    "d": 5,
+    "samples": 500000,
+    "correct": 465888,
+    "source": "paper_dataset/B/20260715/analysis/d5_logits.npz",
+    "raw_integral": 1.0,
+    "isolated_bin_mass": 0.045337999999999996,
+    "matches_previous_histogram_and_display": true
+  },
+  {
+    "d": 7,
+    "samples": 500000,
+    "correct": 477543,
+    "source": "paper_dataset/B/20260715/analysis/d7_logits.npz",
+    "raw_integral": 1.0,
+    "isolated_bin_mass": 2e-06,
+    "matches_previous_histogram_and_display": true
+  },
+  {
+    "d": 9,
+    "samples": 301056,
+    "correct": 292186,
+    "source": "paper_dataset/B/20260715/analysis/d9_logits.npz",
+    "raw_integral": 1.0,
+    "isolated_bin_mass": 6.64328231292517e-06,
+    "matches_previous_histogram_and_display": true
+  }
+]

@@ -1,0 +1,617 @@
+{
+  "scope": "Figure-related postselectors and Bell reference decoders; d=9 d-round epoch 6 is explicitly an alternative to the unavailable evaluated epoch 4. No unused head/balanced checkpoints.",
+  "models": [
+    {
+      "family": "bell_single_round",
+      "distance": 5,
+      "role": "postselector",
+      "figures": [
+        3,
+        4
+      ],
+      "path": "models/bell_single_round/d5.pt",
+      "original_checkpoint": "/scratch/gpfs/SARANGG/hc3285/logical_bell_stim/20260703/online_models/d5_bell_online.pt",
+      "present_in_bundle": true,
+      "checkpoint_status": "present",
+      "exact_figure_checkpoint_available": true,
+      "result_records": 5,
+      "examples": [
+        "data/raw/paper_evaluation.tar.gz::paper_dataset/B/20260704/results/d5_online_postsel.npz",
+        "data/raw/paper_evaluation.tar.gz::paper_dataset/B/20260718/results_p06/d5_online_postsel.npz",
+        "data/raw/paper_evaluation.tar.gz::paper_dataset/B/20260718/results_p02/d5_online_postsel.npz"
+      ],
+      "observed_epochs": [
+        8
+      ],
+      "evidence": "checkpoint named directly by saved evaluation metadata"
+    },
+    {
+      "family": "bell_single_round",
+      "distance": 7,
+      "role": "postselector",
+      "figures": [
+        3,
+        4
+      ],
+      "path": "models/bell_single_round/d7.pt",
+      "original_checkpoint": "/scratch/gpfs/SARANGG/hc3285/logical_bell_stim/20260703/online_models/d7_bell_online.pt",
+      "present_in_bundle": true,
+      "checkpoint_status": "present",
+      "exact_figure_checkpoint_available": true,
+      "result_records": 5,
+      "examples": [
+        "data/raw/paper_evaluation.tar.gz::paper_dataset/B/20260704/results/d7_online_postsel.npz",
+        "data/raw/paper_evaluation.tar.gz::paper_dataset/B/20260718/results_p06/d7_online_postsel.npz",
+        "data/raw/paper_evaluation.tar.gz::paper_dataset/B/20260718/results_p02/d7_online_postsel.npz"
+      ],
+      "observed_epochs": [
+        2
+      ],
+      "evidence": "checkpoint named directly by saved evaluation metadata"
+    },
+    {
+      "family": "bell_single_round",
+      "distance": 9,
+      "role": "postselector",
+      "figures": [
+        3,
+        4
+      ],
+      "path": "models/bell_single_round/d9.pt",
+      "original_checkpoint": "/scratch/gpfs/SARANGG/hc3285/logical_bell_stim/20260703/online_models/d9_bell_online.pt",
+      "present_in_bundle": true,
+      "checkpoint_status": "present",
+      "exact_figure_checkpoint_available": true,
+      "result_records": 5,
+      "examples": [
+        "data/raw/paper_evaluation.tar.gz::paper_dataset/B/20260704/results/d9_online_postsel.npz",
+        "data/raw/paper_evaluation.tar.gz::paper_dataset/B/20260718/results_p06/d9_online_postsel.npz",
+        "data/raw/paper_evaluation.tar.gz::paper_dataset/B/20260718/results_p02/d9_online_postsel.npz"
+      ],
+      "observed_epochs": [
+        4
+      ],
+      "evidence": "checkpoint named directly by saved evaluation metadata"
+    },
+    {
+      "family": "bell_single_round",
+      "distance": 11,
+      "role": "postselector",
+      "figures": [
+        4
+      ],
+      "path": "models/bell_single_round/d11.pt",
+      "original_checkpoint": "/scratch/gpfs/SARANGG/hc3285/logical_bell_stim/20260703/online_models/d11_bell_online.pt",
+      "present_in_bundle": true,
+      "checkpoint_status": "present",
+      "exact_figure_checkpoint_available": true,
+      "result_records": 4,
+      "examples": [
+        "data/raw/paper_evaluation.tar.gz::paper_dataset/B/20260704/results/d11_online_postsel.npz",
+        "data/raw/paper_evaluation.tar.gz::paper_dataset/B/20260718/results_p06/d11_online_postsel.npz",
+        "data/raw/paper_evaluation.tar.gz::paper_dataset/B/20260718/results_p02/d11_online_postsel.npz"
+      ],
+      "observed_epochs": [
+        6
+      ],
+      "evidence": "checkpoint named directly by saved evaluation metadata"
+    },
+    {
+      "family": "bell_reference_decoder",
+      "distance": 5,
+      "role": "reference decoder",
+      "figures": [
+        4
+      ],
+      "path": "models/bell_reference_decoder/d5.pt",
+      "original_checkpoint": "/scratch/gpfs/SARANGG/hc3285/logical_bell_stim/20260630/offline_models/d5_bell_offline.pt",
+      "present_in_bundle": true,
+      "checkpoint_status": "present",
+      "exact_figure_checkpoint_available": true,
+      "result_records": 0,
+      "examples": [],
+      "observed_epochs": [],
+      "evidence": "reference decoder used to generate correctness labels; dependency comes from the Bell relabeling pipeline, not a separate plotted postselector"
+    },
+    {
+      "family": "bell_reference_decoder",
+      "distance": 7,
+      "role": "reference decoder",
+      "figures": [
+        4
+      ],
+      "path": "models/bell_reference_decoder/d7.pt",
+      "original_checkpoint": "/scratch/gpfs/SARANGG/hc3285/logical_bell_stim/20260630/offline_models/d7_bell_offline.pt",
+      "present_in_bundle": true,
+      "checkpoint_status": "present",
+      "exact_figure_checkpoint_available": true,
+      "result_records": 0,
+      "examples": [],
+      "observed_epochs": [],
+      "evidence": "reference decoder used to generate correctness labels; dependency comes from the Bell relabeling pipeline, not a separate plotted postselector"
+    },
+    {
+      "family": "bell_reference_decoder",
+      "distance": 9,
+      "role": "reference decoder",
+      "figures": [
+        4
+      ],
+      "path": "models/bell_reference_decoder/d9.pt",
+      "original_checkpoint": "/scratch/gpfs/SARANGG/hc3285/logical_bell_stim/20260630/offline_models/d9_bell_offline.pt",
+      "present_in_bundle": true,
+      "checkpoint_status": "present",
+      "exact_figure_checkpoint_available": true,
+      "result_records": 0,
+      "examples": [],
+      "observed_epochs": [],
+      "evidence": "reference decoder used to generate correctness labels; dependency comes from the Bell relabeling pipeline, not a separate plotted postselector"
+    },
+    {
+      "family": "bell_reference_decoder",
+      "distance": 11,
+      "role": "reference decoder",
+      "figures": [
+        4
+      ],
+      "path": "models/bell_reference_decoder/d11.pt",
+      "original_checkpoint": "/scratch/gpfs/SARANGG/hc3285/logical_bell_stim/20260630/offline_models/d11_bell_offline.pt",
+      "present_in_bundle": true,
+      "checkpoint_status": "present",
+      "exact_figure_checkpoint_available": true,
+      "result_records": 0,
+      "examples": [],
+      "observed_epochs": [],
+      "evidence": "reference decoder used to generate correctness labels; dependency comes from the Bell relabeling pipeline, not a separate plotted postselector"
+    },
+    {
+      "family": "bell_single_round_q001",
+      "distance": 5,
+      "role": "postselector",
+      "figures": [
+        3
+      ],
+      "path": "models/bell_single_round_q001/d5.pt",
+      "original_checkpoint": "/scratch/gpfs/SARANGG/hc3285/logical_bell_stim/20260715/online_models/d5_bell_online.pt",
+      "present_in_bundle": true,
+      "checkpoint_status": "present",
+      "exact_figure_checkpoint_available": true,
+      "result_records": 0,
+      "examples": [],
+      "observed_epochs": [],
+      "evidence": "saved per-shot logits have no checkpoint metadata; source pipeline is code/research/20260715/dump_logits_plain_vs_bal05.py; original archive provides the plain checkpoint"
+    },
+    {
+      "family": "bell_single_round_q001",
+      "distance": 7,
+      "role": "postselector",
+      "figures": [
+        3
+      ],
+      "path": "models/bell_single_round_q001/d7.pt",
+      "original_checkpoint": "/scratch/gpfs/SARANGG/hc3285/logical_bell_stim/20260715/online_models/d7_bell_online.pt",
+      "present_in_bundle": true,
+      "checkpoint_status": "present",
+      "exact_figure_checkpoint_available": true,
+      "result_records": 0,
+      "examples": [],
+      "observed_epochs": [],
+      "evidence": "saved per-shot logits have no checkpoint metadata; source pipeline is code/research/20260715/dump_logits_plain_vs_bal05.py; original archive provides the plain checkpoint"
+    },
+    {
+      "family": "bell_single_round_q001",
+      "distance": 9,
+      "role": "postselector",
+      "figures": [
+        3
+      ],
+      "path": "models/bell_single_round_q001/d9.pt",
+      "original_checkpoint": "/scratch/gpfs/SARANGG/hc3285/logical_bell_stim/20260715/online_models/d9_bell_online.pt",
+      "present_in_bundle": true,
+      "checkpoint_status": "present",
+      "exact_figure_checkpoint_available": true,
+      "result_records": 0,
+      "examples": [],
+      "observed_epochs": [],
+      "evidence": "saved per-shot logits have no checkpoint metadata; source pipeline is code/research/20260715/dump_logits_plain_vs_bal05.py; original archive provides the plain checkpoint"
+    },
+    {
+      "family": "bell_reference_decoder_q001",
+      "distance": 5,
+      "role": "reference decoder",
+      "figures": [
+        3
+      ],
+      "path": "models/bell_reference_decoder_q001/d5.pt",
+      "original_checkpoint": "/scratch/gpfs/SARANGG/hc3285/logical_bell_stim/20260712/offline_models_even1ro/d5_bell_offline.pt",
+      "present_in_bundle": true,
+      "checkpoint_status": "present",
+      "exact_figure_checkpoint_available": true,
+      "result_records": 0,
+      "examples": [],
+      "observed_epochs": [],
+      "evidence": "reference decoder used to generate correctness labels; dependency comes from the Bell relabeling pipeline, not a separate plotted postselector"
+    },
+    {
+      "family": "bell_reference_decoder_q001",
+      "distance": 7,
+      "role": "reference decoder",
+      "figures": [
+        3
+      ],
+      "path": "models/bell_reference_decoder_q001/d7.pt",
+      "original_checkpoint": "/scratch/gpfs/SARANGG/hc3285/logical_bell_stim/20260712/offline_models_even1ro/d7_bell_offline.pt",
+      "present_in_bundle": true,
+      "checkpoint_status": "present",
+      "exact_figure_checkpoint_available": true,
+      "result_records": 0,
+      "examples": [],
+      "observed_epochs": [],
+      "evidence": "reference decoder used to generate correctness labels; dependency comes from the Bell relabeling pipeline, not a separate plotted postselector"
+    },
+    {
+      "family": "bell_reference_decoder_q001",
+      "distance": 9,
+      "role": "reference decoder",
+      "figures": [
+        3
+      ],
+      "path": "models/bell_reference_decoder_q001/d9.pt",
+      "original_checkpoint": "/scratch/gpfs/SARANGG/hc3285/logical_bell_stim/20260712/offline_models_even1ro/d9_bell_offline.pt",
+      "present_in_bundle": true,
+      "checkpoint_status": "present",
+      "exact_figure_checkpoint_available": true,
+      "result_records": 0,
+      "examples": [],
+      "observed_epochs": [],
+      "evidence": "reference decoder used to generate correctness labels; dependency comes from the Bell relabeling pipeline, not a separate plotted postselector"
+    },
+    {
+      "family": "bell_d_round",
+      "distance": 5,
+      "role": "postselector",
+      "figures": [
+        4
+      ],
+      "path": "models/bell_d_round/d5.pt",
+      "original_checkpoint": "/scratch/gpfs/SARANGG/hc3285/logical_bell_stim/20260718/bell3d_models/d5_bell3d_online.pt",
+      "present_in_bundle": true,
+      "checkpoint_status": "present",
+      "exact_figure_checkpoint_available": true,
+      "result_records": 1,
+      "examples": [
+        "data/raw/bell_d_round.tar.gz::20260718/results_bell3d_postsel/d5_bell3d_postsel.npz"
+      ],
+      "observed_epochs": [
+        10
+      ],
+      "evidence": "checkpoint named directly by saved evaluation metadata"
+    },
+    {
+      "family": "bell_d_round",
+      "distance": 7,
+      "role": "postselector",
+      "figures": [
+        4
+      ],
+      "path": "models/bell_d_round/d7.pt",
+      "original_checkpoint": "/scratch/gpfs/SARANGG/hc3285/logical_bell_stim/20260718/bell3d_models/d7_bell3d_online.pt",
+      "present_in_bundle": true,
+      "checkpoint_status": "present",
+      "exact_figure_checkpoint_available": true,
+      "result_records": 1,
+      "examples": [
+        "data/raw/bell_d_round.tar.gz::20260718/results_bell3d_postsel/d7_bell3d_postsel.npz"
+      ],
+      "observed_epochs": [
+        10
+      ],
+      "evidence": "checkpoint named directly by saved evaluation metadata"
+    },
+    {
+      "family": "bell_d_round",
+      "distance": 9,
+      "role": "postselector",
+      "figures": [
+        4
+      ],
+      "path": "models/bell_d_round/d9_epoch6.pt",
+      "original_checkpoint": "/scratch/gpfs/SARANGG/hc3285/logical_bell_stim/20260718/bell3d_models/d9_bell3d_online.pt",
+      "present_in_bundle": true,
+      "checkpoint_status": "alternative",
+      "exact_figure_checkpoint_available": false,
+      "limitation": "Fig. 4(b), d=9 d-round curve uses epoch 4. This is epoch 6 and must not be represented as the checkpoint behind those saved counts.",
+      "result_records": 1,
+      "examples": [
+        "data/raw/bell_d_round.tar.gz::20260718/results_bell3d_postsel/d9_bell3d_postsel.npz"
+      ],
+      "observed_epochs": [
+        4
+      ],
+      "evidence": "checkpoint named directly by saved evaluation metadata"
+    },
+    {
+      "family": "mbqc_single_rate_noisy_readout",
+      "distance": 5,
+      "role": "postselector",
+      "figures": [
+        5
+      ],
+      "path": "models/mbqc_single_rate_noisy_readout/d5.pt",
+      "original_checkpoint": "/scratch/gpfs/SARANGG/hc3285/EA_partial_gap_estimation/20260828/models_st_p025/d5_st_attn.pt",
+      "present_in_bundle": true,
+      "checkpoint_status": "present",
+      "exact_figure_checkpoint_available": true,
+      "result_records": 6,
+      "examples": [
+        "data/raw/mbqc_single_rate_baseline.tar.gz::single_p_noisy_readout_baseline/scratch/20260831/MBQC/eval/d5_chain_p01_s1.npz",
+        "data/raw/mbqc_single_rate_baseline.tar.gz::single_p_noisy_readout_baseline/scratch/20260831/MBQC/eval/d5_chain_p025_s1.npz",
+        "data/raw/mbqc_single_rate_baseline.tar.gz::single_p_noisy_readout_baseline/scratch/20260831/MBQC/eval/d5_chain_p02_s1.npz"
+      ],
+      "observed_epochs": [],
+      "evidence": "checkpoint named directly by saved evaluation metadata"
+    },
+    {
+      "family": "mbqc_single_rate_noisy_readout",
+      "distance": 7,
+      "role": "postselector",
+      "figures": [
+        5
+      ],
+      "path": "models/mbqc_single_rate_noisy_readout/d7.pt",
+      "original_checkpoint": "/scratch/gpfs/SARANGG/hc3285/EA_partial_gap_estimation/20260828/models_st_p025/d7_st_attn.pt",
+      "present_in_bundle": true,
+      "checkpoint_status": "present",
+      "exact_figure_checkpoint_available": true,
+      "result_records": 9,
+      "examples": [
+        "data/raw/mbqc_single_rate_baseline.tar.gz::single_p_noisy_readout_baseline/scratch/20260831/MBQC/eval/d7_chain_p01_s1.npz",
+        "data/raw/mbqc_single_rate_baseline.tar.gz::single_p_noisy_readout_baseline/scratch/20260831/MBQC/eval/d7_chain_p025_s1.npz",
+        "data/raw/mbqc_single_rate_baseline.tar.gz::single_p_noisy_readout_baseline/scratch/20260831/MBQC/eval/d7_chain_p02_s1.npz"
+      ],
+      "observed_epochs": [],
+      "evidence": "checkpoint named directly by saved evaluation metadata"
+    },
+    {
+      "family": "mbqc_single_rate_noisy_readout",
+      "distance": 9,
+      "role": "postselector",
+      "figures": [
+        5
+      ],
+      "path": "models/mbqc_single_rate_noisy_readout/d9.pt",
+      "original_checkpoint": "/scratch/gpfs/SARANGG/hc3285/EA_partial_gap_estimation/20260828/models_st_p025/d9_st_attn.pt",
+      "present_in_bundle": true,
+      "checkpoint_status": "present",
+      "exact_figure_checkpoint_available": true,
+      "result_records": 10,
+      "examples": [
+        "data/raw/mbqc_single_rate_baseline.tar.gz::single_p_noisy_readout_baseline/scratch/20260831/MBQC/eval/d9_chain_p01_s1.npz",
+        "data/raw/mbqc_single_rate_baseline.tar.gz::single_p_noisy_readout_baseline/scratch/20260831/MBQC/eval/d9_chain_p025_s1.npz",
+        "data/raw/mbqc_single_rate_baseline.tar.gz::single_p_noisy_readout_baseline/scratch/20260831/MBQC/eval/d9_chain_p02_s1.npz"
+      ],
+      "observed_epochs": [],
+      "evidence": "checkpoint named directly by saved evaluation metadata"
+    },
+    {
+      "family": "mbqc_single_rate_perfect_readout",
+      "distance": 5,
+      "role": "postselector",
+      "figures": [
+        7
+      ],
+      "path": "models/mbqc_single_rate_perfect_readout/d5.pt",
+      "original_checkpoint": "/scratch/gpfs/SARANGG/hc3285/EA_partial_gap_estimation/20260903/models_st_pf_p025/d5_st_attn.pt",
+      "present_in_bundle": true,
+      "checkpoint_status": "present",
+      "exact_figure_checkpoint_available": true,
+      "result_records": 8,
+      "examples": [
+        "data/raw/paper_evaluation.tar.gz::paper_dataset/S/20260907/eval/d5_st025pf_p01_s1001_logit_tally.npz",
+        "data/raw/paper_evaluation.tar.gz::paper_dataset/S/20260907/eval/d5_st025pf_p02_s1001_logit_tally.npz",
+        "data/raw/paper_evaluation.tar.gz::paper_dataset/S/20260907/eval/d5_st025pf_p005_s1001_logit_tally.npz"
+      ],
+      "observed_epochs": [
+        3
+      ],
+      "evidence": "checkpoint named directly by saved evaluation metadata"
+    },
+    {
+      "family": "mbqc_single_rate_perfect_readout",
+      "distance": 7,
+      "role": "postselector",
+      "figures": [
+        7
+      ],
+      "path": "models/mbqc_single_rate_perfect_readout/d7.pt",
+      "original_checkpoint": "/scratch/gpfs/SARANGG/hc3285/EA_partial_gap_estimation/20260903/models_st_pf_p025/d7_st_attn.pt",
+      "present_in_bundle": true,
+      "checkpoint_status": "present",
+      "exact_figure_checkpoint_available": true,
+      "result_records": 8,
+      "examples": [
+        "data/raw/paper_evaluation.tar.gz::paper_dataset/S/20260907/eval/d7_st025pf_p01_s1001_logit_tally.npz",
+        "data/raw/paper_evaluation.tar.gz::paper_dataset/S/20260907/eval/d7_st025pf_p005_s1001_logit_tally.npz",
+        "data/raw/paper_evaluation.tar.gz::paper_dataset/S/20260907/eval/d7_st025pf_p02_s1001_logit_tally.npz"
+      ],
+      "observed_epochs": [
+        4
+      ],
+      "evidence": "checkpoint named directly by saved evaluation metadata"
+    },
+    {
+      "family": "mbqc_single_rate_perfect_readout",
+      "distance": 9,
+      "role": "postselector",
+      "figures": [
+        7
+      ],
+      "path": "models/mbqc_single_rate_perfect_readout/d9.pt",
+      "original_checkpoint": "/scratch/gpfs/SARANGG/hc3285/EA_partial_gap_estimation/20260903/models_st_pf_p025/d9_st_attn.pt",
+      "present_in_bundle": true,
+      "checkpoint_status": "present",
+      "exact_figure_checkpoint_available": true,
+      "result_records": 14,
+      "examples": [
+        "data/raw/paper_evaluation.tar.gz::paper_dataset/S/20260907/eval/d9_st025pf_p01_s1001_logit_tally.npz",
+        "data/raw/paper_evaluation.tar.gz::paper_dataset/S/20260907/eval/d9_st025pf_p005_s1004_logit_tally.npz",
+        "data/raw/paper_evaluation.tar.gz::paper_dataset/S/20260907/eval/d9_st025pf_p005_s1003_logit_tally.npz"
+      ],
+      "observed_epochs": [
+        4
+      ],
+      "evidence": "checkpoint named directly by saved evaluation metadata"
+    },
+    {
+      "family": "mbqc_perfect_readout_film",
+      "distance": 5,
+      "role": "postselector",
+      "figures": [
+        8
+      ],
+      "path": "models/mbqc_perfect_readout_film/d5.pt",
+      "original_checkpoint": "/scratch/gpfs/SARANGG/hc3285/EA_partial_gap_estimation/20260916/models_film/d5_film.pt",
+      "present_in_bundle": true,
+      "checkpoint_status": "present",
+      "exact_figure_checkpoint_available": true,
+      "result_records": 4,
+      "examples": [
+        "data/raw/paper_evaluation.tar.gz::paper_dataset/S/20260919/MBQC/eval/d5_film_chain_p01_s11.npz",
+        "data/raw/paper_evaluation.tar.gz::paper_dataset/S/20260919/MBQC/eval/d5_film_chain_p025_s11.npz",
+        "data/raw/paper_evaluation.tar.gz::paper_dataset/S/20260919/MBQC/eval/d5_film_chain_p02_s11.npz"
+      ],
+      "observed_epochs": [
+        3
+      ],
+      "evidence": "checkpoint named directly by saved evaluation metadata"
+    },
+    {
+      "family": "mbqc_perfect_readout_film",
+      "distance": 7,
+      "role": "postselector",
+      "figures": [
+        8
+      ],
+      "path": "models/mbqc_perfect_readout_film/d7.pt",
+      "original_checkpoint": "/scratch/gpfs/SARANGG/hc3285/EA_partial_gap_estimation/20260916/models_film/d7_film.pt",
+      "present_in_bundle": true,
+      "checkpoint_status": "present",
+      "exact_figure_checkpoint_available": true,
+      "result_records": 4,
+      "examples": [
+        "data/raw/paper_evaluation.tar.gz::paper_dataset/S/20260919/MBQC/eval/d7_film_chain_p01_s11.npz",
+        "data/raw/paper_evaluation.tar.gz::paper_dataset/S/20260919/MBQC/eval/d7_film_chain_p025_s11.npz",
+        "data/raw/paper_evaluation.tar.gz::paper_dataset/S/20260919/MBQC/eval/d7_film_chain_p02_s11.npz"
+      ],
+      "observed_epochs": [
+        3
+      ],
+      "evidence": "checkpoint named directly by saved evaluation metadata"
+    },
+    {
+      "family": "mbqc_perfect_readout_film",
+      "distance": 9,
+      "role": "postselector",
+      "figures": [
+        8
+      ],
+      "path": "models/mbqc_perfect_readout_film/d9.pt",
+      "original_checkpoint": "/scratch/gpfs/SARANGG/hc3285/EA_partial_gap_estimation/20260916/models_film/d9_film.pt",
+      "present_in_bundle": true,
+      "checkpoint_status": "present",
+      "exact_figure_checkpoint_available": true,
+      "result_records": 7,
+      "examples": [
+        "data/raw/paper_evaluation.tar.gz::paper_dataset/S/20260919/MBQC/eval/d9_film_chain_p01_s11.npz",
+        "data/raw/paper_evaluation.tar.gz::paper_dataset/S/20260919/MBQC/eval/d9_film_chain_p025_s11.npz",
+        "data/raw/paper_evaluation.tar.gz::paper_dataset/S/20260919/MBQC/eval/d9_film_chain_p005_s12.npz"
+      ],
+      "observed_epochs": [
+        3
+      ],
+      "evidence": "checkpoint named directly by saved evaluation metadata"
+    },
+    {
+      "family": "mbqc_noisy_readout_film",
+      "distance": 5,
+      "role": "postselector",
+      "figures": [
+        1,
+        2,
+        5,
+        6,
+        8
+      ],
+      "path": "models/mbqc_noisy_readout_film/d5.pt",
+      "original_checkpoint": "/scratch/gpfs/SARANGG/hc3285/EA_partial_gap_estimation/20260922/models_film/d5_film.pt",
+      "present_in_bundle": true,
+      "checkpoint_status": "present",
+      "exact_figure_checkpoint_available": true,
+      "result_records": 4,
+      "examples": [
+        "data/raw/paper_evaluation.tar.gz::paper_dataset/S/20260922/MBQC/eval/d5_film_chain_p01_s11.npz",
+        "data/raw/paper_evaluation.tar.gz::paper_dataset/S/20260922/MBQC/eval/d5_film_chain_p025_s11.npz",
+        "data/raw/paper_evaluation.tar.gz::paper_dataset/S/20260922/MBQC/eval/d5_film_chain_p02_s11.npz"
+      ],
+      "observed_epochs": [
+        3
+      ],
+      "evidence": "checkpoint named directly by saved evaluation metadata"
+    },
+    {
+      "family": "mbqc_noisy_readout_film",
+      "distance": 7,
+      "role": "postselector",
+      "figures": [
+        1,
+        2,
+        5,
+        6,
+        8
+      ],
+      "path": "models/mbqc_noisy_readout_film/d7.pt",
+      "original_checkpoint": "/scratch/gpfs/SARANGG/hc3285/EA_partial_gap_estimation/20260922/models_film/d7_film.pt",
+      "present_in_bundle": true,
+      "checkpoint_status": "present",
+      "exact_figure_checkpoint_available": true,
+      "result_records": 4,
+      "examples": [
+        "data/raw/paper_evaluation.tar.gz::paper_dataset/S/20260922/MBQC/eval/d7_film_chain_p01_s11.npz",
+        "data/raw/paper_evaluation.tar.gz::paper_dataset/S/20260922/MBQC/eval/d7_film_chain_p025_s11.npz",
+        "data/raw/paper_evaluation.tar.gz::paper_dataset/S/20260922/MBQC/eval/d7_film_chain_p02_s11.npz"
+      ],
+      "observed_epochs": [
+        3
+      ],
+      "evidence": "checkpoint named directly by saved evaluation metadata"
+    },
+    {
+      "family": "mbqc_noisy_readout_film",
+      "distance": 9,
+      "role": "postselector",
+      "figures": [
+        1,
+        2,
+        5,
+        6,
+        8
+      ],
+      "path": "models/mbqc_noisy_readout_film/d9.pt",
+      "original_checkpoint": "/scratch/gpfs/SARANGG/hc3285/EA_partial_gap_estimation/20260922/models_film/d9_film.pt",
+      "present_in_bundle": true,
+      "checkpoint_status": "present",
+      "exact_figure_checkpoint_available": true,
+      "result_records": 37,
+      "examples": [
+        "data/raw/mbqc_p005_topup.tar.gz::20260922/MBQC/eval/d9_film_chain_p005_s11.npz",
+        "data/raw/mbqc_p005_topup.tar.gz::20260922/MBQC/eval/d9_film_chain_p005_s12.npz",
+        "data/raw/mbqc_p005_topup.tar.gz::20260922/MBQC/eval/d9_film_chain_p005_s13.npz"
+      ],
+      "observed_epochs": [
+        3
+      ],
+      "evidence": "checkpoint named directly by saved evaluation metadata"
+    }
+  ],
+  "other_checkpoints_in_raw_archive_not_included": []
+}

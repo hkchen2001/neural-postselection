@@ -1,0 +1,54 @@
+{
+  "page_points": [
+    511.2,
+    169.37728501518276
+  ],
+  "gap": 3.874066700709065,
+  "gutter": 9.039488968321152,
+  "scales_from_approved": [
+    0.7059936377993944,
+    0.651164946254216,
+    0.7049442747702166
+  ],
+  "placements": [
+    {
+      "source": "manuscript/figures/candidates/figure1_font150_v2_20261114/panel_ab/figure1_problem_v13_font150.pdf",
+      "crop": [
+        2.797307692307693,
+        7.047862068965531,
+        246.51076923076923,
+        217.44
+      ],
+      "scale": 0.7059936377993944,
+      "x": 3.0,
+      "width": 172.06015329222126,
+      "height": 148.53551082232298
+    },
+    {
+      "source": "manuscript/figures/candidates/figure1_font150_v2_20261114/panel_c/figure_nn_training_v12_font150.pdf",
+      "crop": [
+        13.3,
+        8.8,
+        250.7,
+        259.7
+      ],
+      "scale": 0.651164946254216,
+      "x": 187.97370896125148,
+      "width": 154.58655824075086,
+      "height": 163.37728501518276
+    },
+    {
+      "source": "manuscript/figures/candidates/figure1_font150_v2_20261114/panel_d/nn_unselected_perfect_bulk.pdf",
+      "crop": [
+        11.55,
+        5.8,
+        228.2,
+        222.2
+      ],
+      "scale": 0.7049442747702166,
+      "x": 355.47382287103255,
+      "width": 152.7261771289674,
+      "height": 152.54994106027485
+    }
+  ]
+}

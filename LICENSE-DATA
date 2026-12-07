@@ -1,0 +1,22 @@
+Data, model weights, and figure artwork license
+
+The original evaluation data under data/, model checkpoint files under models/,
+standalone figures under figures/paper/, and PDF/SVG artwork under figures/source/
+are licensed under the Creative Commons Attribution 4.0 International License
+(CC BY 4.0).
+
+License summary: https://creativecommons.org/licenses/by/4.0/
+Full legal terms: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Attribution: Hongkun Chen and the contributors to neural-postselection,
+"Online Neural Postselection of Fault-Tolerant Quantum Resources".
+Repository: https://github.com/hkchen2001/neural-postselection
+
+When sharing or adapting these materials, give appropriate credit, provide a
+link to the license, and indicate whether changes were made, as required by
+the license. The linked legal terms govern; this notice is not a substitute
+for them.
+
+This grant excludes third-party materials. Source code and plotting scripts
+are covered separately by the MIT License in LICENSE, subject to the exceptions
+stated in README.md.

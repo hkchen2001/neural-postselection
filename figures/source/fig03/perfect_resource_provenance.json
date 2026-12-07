@@ -1,0 +1,50 @@
+[
+  {
+    "member": "paper_dataset/B/20260802/nobell_baseline/d5_N5_p0p01_nobell_baseline.npz",
+    "sha256": "ae5bc10f85bcd069e73bdc7f509add15c55763879b198c8977281ed31f2b7b02",
+    "metadata": {
+      "circuit": "repeated_teleport_postsel.build_repeated_teleport_z_memory_records",
+      "decoders": "nominal = full-noise DEM; matched = nobell circuit's own DEM",
+      "distance": 5,
+      "min_wrong": 200,
+      "n_teleport": "d",
+      "noise": "baseline: p_bell=q=p_idle=p (20260720); nobell: p_bell=0, q_ancilla=0, q=p_idle=p (P0 encoding + readouts keep q)",
+      "p": 0.01,
+      "seed": 1,
+      "shots_max": 10000000,
+      "shots_min": 10000000
+    }
+  },
+  {
+    "member": "paper_dataset/B/20260802/nobell_baseline/d7_N7_p0p01_nobell_baseline.npz",
+    "sha256": "da6ff92bf9f2346f1fa95959c9ae9e620354b887fb6cbbbe3aa444426981d664",
+    "metadata": {
+      "circuit": "repeated_teleport_postsel.build_repeated_teleport_z_memory_records",
+      "decoders": "nominal = full-noise DEM; matched = nobell circuit's own DEM",
+      "distance": 7,
+      "min_wrong": 200,
+      "n_teleport": "d",
+      "noise": "baseline: p_bell=q=p_idle=p (20260720); nobell: p_bell=0, q_ancilla=0, q=p_idle=p (P0 encoding + readouts keep q)",
+      "p": 0.01,
+      "seed": 1,
+      "shots_max": 10000000,
+      "shots_min": 10000000
+    }
+  },
+  {
+    "member": "paper_dataset/B/20260802/nobell_baseline/d9_N9_p0p01_nobell_baseline.npz",
+    "sha256": "ac093f3b9b619e65cf2e4345b9ce773310d6d302a98df971c749d94ac15b3e38",
+    "metadata": {
+      "circuit": "repeated_teleport_postsel.build_repeated_teleport_z_memory_records",
+      "decoders": "nominal = full-noise DEM; matched = nobell circuit's own DEM",
+      "distance": 9,
+      "min_wrong": 200,
+      "n_teleport": "d",
+      "noise": "baseline: p_bell=q=p_idle=p (20260720); nobell: p_bell=0, q_ancilla=0, q=p_idle=p (P0 encoding + readouts keep q)",
+      "p": 0.01,
+      "seed": 1,
+      "shots_max": 10000000,
+      "shots_min": 10000000
+    }
+  }
+]

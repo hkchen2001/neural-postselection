@@ -1,0 +1,122 @@
+[
+  {
+    "path": "code/research/20260709/postselect_online.py",
+    "original_sha256": "52b98efa30d999aff56c94d01405d26c41811b716c9adac8b6c884f243e32ff8",
+    "sha256": "e22a1c271fa03e5a3edadc34c83abdb231228022918e20d285522031b8778080",
+    "change": "Resolve source imports relative to code/research instead of the original cluster home directory. Handle --help before simulation setup."
+  },
+  {
+    "path": "code/research/20260802/run_nobell_baseline.py",
+    "original_sha256": "361245bf460887f62592abfbaaabe8f4fe4506dada0b38416e761020cdf62871",
+    "sha256": "cdf3b46b30dfda71b24be872f3a468fb4d039fab13c3392fe263d9e588eccebd",
+    "change": "Resolve source imports relative to code/research instead of the original cluster home directory. Handle --help before simulation setup."
+  },
+  {
+    "path": "code/research/20260715/dump_logits_plain_vs_bal05.py",
+    "original_sha256": "ad2cc8249132ca79512e973dbcac030b7d1a49e10677e822cd20afee87941766",
+    "sha256": "9a77cb41c98a877f9964d00ca83bb2abb089ce6cd0baaac74df1d327cdd13712",
+    "change": "Resolve source imports relative to code/research instead of the original cluster home directory. Handle --help before simulation setup."
+  },
+  {
+    "path": "code/research/20260704/postselect_online.py",
+    "original_sha256": "2f9af737c8bea013411d352903f9abb0ea74b693b0168812614b0d0f6fdf40c3",
+    "sha256": "bdcde155df2ae2dccc14671339ba8095d12ef0a937e166dc09e8d206a14d08de",
+    "change": "Resolve source imports relative to code/research instead of the original cluster home directory. Handle --help before simulation setup."
+  },
+  {
+    "path": "code/research/20260824/noisy_readout_dataset.py",
+    "original_sha256": "edef9ddb273575e0a4e701af4899a4d9508033bcf08640eadd1c0b6024e26216",
+    "sha256": "0410ffbe4aa53224266c182efe3ee7674b6f377123305d62590f40f412ec005f",
+    "change": "Resolve source imports relative to code/research instead of the original cluster home directory."
+  },
+  {
+    "path": "code/research/20260824/build_circuit.py",
+    "original_sha256": "57bd062231416d86617129c4646df229412314618e08f267d91bb717999ccbeb",
+    "sha256": "3951770fe37be40361b3a62be8cf505a60076abaeb81523c14bda416a939b117",
+    "change": "Resolve source imports relative to code/research instead of the original cluster home directory."
+  },
+  {
+    "path": "code/research/20260824/model_attn.py",
+    "original_sha256": "22685aa10e578b4173c2f7b290f9dc9dbaa61599adea75fad3f94e8281bf7aae",
+    "sha256": "bcb7c7462ab9b41f665a6dd35f37cff8313bc5e042ee072f2e6f2f7d58aa3693",
+    "change": "Resolve source imports relative to code/research instead of the original cluster home directory."
+  },
+  {
+    "path": "code/research/20260831/MBQC/chain_windows.py",
+    "original_sha256": "8a37b3e5cb21bd6226f33da252d1c7dece6d5db15e2151d6e87541dde0c68f5b",
+    "sha256": "9ab0142cc551ef0bf2b1d6eaadef1c2d739f0767e2c6507e5e7c087dbcad7233",
+    "change": "Resolve source imports relative to code/research instead of the original cluster home directory."
+  },
+  {
+    "path": "code/research/20260806/postselect_logit_sweep.py",
+    "original_sha256": "7cbc85e6e83c93c01ca7058d6407864e36b8c3717f61a155f4218941700e0e5a",
+    "sha256": "25535f7c7f74aa1636391936be21ed3ae427e4611c56aab852d87706d36ea78b",
+    "change": "Resolve source imports relative to code/research instead of the original cluster home directory. Handle --help before simulation setup."
+  },
+  {
+    "path": "code/research/20260720/run_pooled_teleport.py",
+    "original_sha256": "267faa77ca658a60f4c9f36c14bedf77757efc68ecae045c6bbc74b76bd5ca28",
+    "sha256": "5d11d78cfa4962778a5e18991b666b60f07f510211ffa2b387a834f91184c3bf",
+    "change": "Resolve source imports relative to code/research instead of the original cluster home directory. Handle --help before simulation setup."
+  },
+  {
+    "path": "code/research/20260718/postselect_bell3d_stream.py",
+    "original_sha256": "f7245bc6eb179a8eba7037db0f0f6281c3e39a6451b956b39b8de7d38b66ad52",
+    "sha256": "342553302ccb7bd8bfd09d1156056b7b8ebca4acf87ff3a556d36ae6f0cce840",
+    "change": "Resolve source imports relative to code/research instead of the original cluster home directory. Handle --help before simulation setup."
+  },
+  {
+    "path": "code/research/20260718/postselect_bell3d.py",
+    "original_sha256": "3f9ed51a3f511f2a514e7d277d4ec812d77adccee669889811486d0915951447",
+    "sha256": "daf3fba9aec4dc49301e473bbfa23f51bc48422195bdaf0a6ace563e628123d2",
+    "change": "Resolve source imports relative to code/research instead of the original cluster home directory. Handle --help before simulation setup."
+  },
+  {
+    "path": "code/research/20260928/MBQC/pg_scorer.py",
+    "original_sha256": "4b7ca79225fd1ebcd28827ff2f383a00d4ffa6fb4e84eb3c0931f5c5455a138b",
+    "sha256": "1d8d951060bc81710e1a7788be4b6268e1f937da14600bdcd37bd3a6aeb6d346",
+    "change": "Resolve source imports relative to code/research instead of the original cluster home directory. Handle --help before simulation setup."
+  },
+  {
+    "path": "code/research/20260828/postselect_stream_lowp.py",
+    "original_sha256": "0d9220953f773f41046d6f072b655977188aca125ec583132c2aa88b8869060d",
+    "sha256": "d2fb1d91813bb95b6aca2130a460eb45f115e9ad248ec688b93e1651a8cf8d7a",
+    "change": "Handle --help before simulation setup; numerical implementation unchanged."
+  },
+  {
+    "path": "code/research/20260922/MBQC/chain_film.py",
+    "original_sha256": "9614ea15f7d4ddb3b222db9563077356a6a8d00ec7703bbc0764ba5edf9c6968",
+    "sha256": "2118bd60501ce429bb26a68e80e35f61fc94807992296c7cecd1929fbb133581",
+    "change": "Handle --help before simulation setup; numerical implementation unchanged."
+  },
+  {
+    "path": "code/research/20260825/postselect_logit_sweep_arch.py",
+    "original_sha256": "e57b7c1b5402b24e69fd22197c81a42fbe3ceacbf60293c07b9e3d3ee8471d0b",
+    "sha256": "43aae29d6d5bf079849a08382340a6ebd463eddd27d5bc7a5ffb647c9943d0c1",
+    "change": "Handle --help before simulation setup; numerical implementation unchanged."
+  },
+  {
+    "path": "code/research/20260831/MBQC/test_stitch_identity.py",
+    "original_sha256": "3ed1a4755c4dda4341396a437078d2d5d3bf503a0aeb6d809b1a1c9d0e43e331",
+    "sha256": "3e82bacfca061ba6188acfd0de70d1f95fa2afb2ee584345d66e9b19ca17be8c",
+    "change": "Handle --help before simulation setup; numerical implementation unchanged."
+  },
+  {
+    "path": "code/research/20260831/MBQC/postselect_chain.py",
+    "original_sha256": "bd1775b45dc8456bd84e3fea2bfb255a6b6043a892ac20515bb1b9becc8435a5",
+    "sha256": "cd9f5233c17025cc2101b70de35ba0b89e72b83fa4a13d11434072118e5e28a8",
+    "change": "Handle --help before simulation setup; numerical implementation unchanged."
+  },
+  {
+    "path": "code/research/20260919/stream_film.py",
+    "original_sha256": "418484aa8faf072063b5628cba625e3b3ece31f93c27ddd5016e970ecdd8093b",
+    "sha256": "9426017a7c4f2b5748768cc4080302f5482c6ba9227ae44eea2553e0870d8704",
+    "change": "Handle --help before simulation setup; numerical implementation unchanged."
+  },
+  {
+    "path": "code/research/20260919/MBQC/chain_film.py",
+    "original_sha256": "8ee6404cb0a4a4d31562e62aa0c7e7e605ed5edb47833a7394672ef20a1dbf7e",
+    "sha256": "5b6db99091af830c86c5847e26dda52ab4d9e117ee156ec57c73d685b959d543",
+    "change": "Handle --help before simulation setup; numerical implementation unchanged."
+  }
+]

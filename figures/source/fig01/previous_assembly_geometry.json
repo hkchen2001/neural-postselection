@@ -1,0 +1,81 @@
+{
+  "sources_sha256": {
+    "manuscript/figures/figure1_problem_v13.pdf": "b63e9cbad4594320588bc3741d3bdd0ef6a5a7aeecc6a3e411a6a306c428fc04",
+    "manuscript/figures/figure_nn_training_v12.pdf": "4129d7fb6ee87cb63d7dcc94ad6914b93016812505655ec2c78b07db69d68d9f",
+    "manuscript/figures/candidates/overview_training_results_20261026_larger_axis_labels/right_panel/nn_unselected_perfect_bulk.pdf": "df4c548caa980fe824436a5ec12ea6ad9148049bc84455ec723072514edcef1e",
+    "manuscript/main.tex": "bec4aab30b64f12050fb92891563c3f64fbebdeec0727c87e53ab99c0ec3a863"
+  },
+  "page_points": [
+    511.2,
+    151.32426224388013
+  ],
+  "placements": [
+    {
+      "source": "manuscript/figures/figure1_problem_v13.pdf",
+      "crop": [
+        0.7987755102040817,
+        9.047310344827583,
+        238.0061224489796,
+        214.89089655172413
+      ],
+      "scale": 0.7059936377993944,
+      "x": 3.0,
+      "y": 3.0
+    },
+    {
+      "source": "manuscript/figures/figure_nn_training_v12.pdf",
+      "crop": [
+        12.547253886010363,
+        2.54671789242592,
+        237.40093264248702,
+        225.72252469813392
+      ],
+      "scale": 0.651164946254216,
+      "x": 190.46687777804917,
+      "y": 3.0
+    },
+    {
+      "source": "manuscript/figures/candidates/overview_training_results_20261026_larger_axis_labels/right_panel/nn_unselected_perfect_bulk.pdf",
+      "crop": [
+        12.3,
+        16.05,
+        226.95,
+        222.2
+      ],
+      "scale": 0.7049442747702166,
+      "x": 356.88371142057304,
+      "y": 3.0
+    }
+  ],
+  "removed_labels": [
+    [],
+    [
+      {
+        "text": "(a)",
+        "x0": 1.44,
+        "x1": 11.4369427490238,
+        "top": 4.725000000000023,
+        "doctop": 4.725000000000023,
+        "bottom": 13.725000000000023,
+        "upright": true,
+        "height": 9.0,
+        "width": 9.9969427490238,
+        "direction": "ltr"
+      },
+      {
+        "text": "(b)",
+        "x0": 1.44,
+        "x1": 11.9369449462896,
+        "top": 109.12500000000001,
+        "doctop": 109.12500000000001,
+        "bottom": 118.12500000000001,
+        "upright": true,
+        "height": 9.0,
+        "width": 10.4969449462896,
+        "direction": "ltr"
+      }
+    ],
+    []
+  ],
+  "operation": "Vector composition, outer whitespace crop and original subpanel label masks only. No scientific content or manuscript changed."
+}

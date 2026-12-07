@@ -1,0 +1,104 @@
+[
+  {
+    "figure": 1,
+    "pdf": "figures/paper/fig01.pdf",
+    "tables": [
+      "data/figure_tables/fig01/chain_counts.csv",
+      "data/figure_tables/fig01/perfect_bulk_counts.csv",
+      "data/figure_tables/fig01/plotted_values.csv"
+    ],
+    "source_directory": "figures/source/fig01",
+    "model_families": [
+      "mbqc_noisy_readout_film"
+    ]
+  },
+  {
+    "figure": 2,
+    "pdf": "figures/paper/fig02.pdf",
+    "tables": [
+      "data/figure_tables/fig02/chain_counts.csv",
+      "data/figure_tables/fig02/interval_comparison.csv"
+    ],
+    "source_directory": "figures/source/fig02",
+    "model_families": [
+      "mbqc_noisy_readout_film"
+    ]
+  },
+  {
+    "figure": 3,
+    "pdf": "figures/paper/fig03.pdf",
+    "tables": [
+      "data/figure_tables/fig03/histograms.npz",
+      "data/figure_tables/fig03/teleport_plotted_values.csv",
+      "data/figure_tables/fig03/teleport_selection.csv"
+    ],
+    "source_directory": "figures/source/fig03",
+    "model_families": [
+      "bell_reference_decoder_q001",
+      "bell_single_round",
+      "bell_single_round_q001"
+    ]
+  },
+  {
+    "figure": 4,
+    "pdf": "figures/paper/fig04.pdf",
+    "tables": [
+      "data/figure_tables/fig04/d_round_recorded_gains.csv",
+      "data/figure_tables/fig04/histograms_p01.npz",
+      "data/figure_tables/fig04/single_round_gains.csv"
+    ],
+    "source_directory": "figures/source/fig04",
+    "model_families": [
+      "bell_d_round",
+      "bell_reference_decoder",
+      "bell_single_round"
+    ]
+  },
+  {
+    "figure": 5,
+    "pdf": "figures/paper/fig05.pdf",
+    "tables": [
+      "data/figure_tables/fig05/conditioning_counts.csv"
+    ],
+    "source_directory": "figures/source/fig05",
+    "model_families": [
+      "mbqc_noisy_readout_film",
+      "mbqc_single_rate_noisy_readout"
+    ]
+  },
+  {
+    "figure": 6,
+    "pdf": "figures/paper/fig06.pdf",
+    "tables": [
+      "data/figure_tables/fig06/full_mbqc_counts.csv"
+    ],
+    "source_directory": "figures/source/fig06",
+    "model_families": [
+      "mbqc_noisy_readout_film"
+    ]
+  },
+  {
+    "figure": 7,
+    "pdf": "figures/paper/fig07.pdf",
+    "tables": [
+      "data/figure_tables/fig07/transfer_counts.csv",
+      "data/figure_tables/fig07/transfer_effective_counts.csv"
+    ],
+    "source_directory": "figures/source/shared",
+    "model_families": [
+      "mbqc_single_rate_perfect_readout"
+    ]
+  },
+  {
+    "figure": 8,
+    "pdf": "figures/paper/fig08.pdf",
+    "tables": [
+      "data/figure_tables/fig08/readout_training_counts.csv"
+    ],
+    "source_directory": "figures/source/shared",
+    "model_families": [
+      "mbqc_noisy_readout_film",
+      "mbqc_perfect_readout_film"
+    ]
+  }
+]

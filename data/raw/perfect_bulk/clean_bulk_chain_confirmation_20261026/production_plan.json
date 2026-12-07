@@ -1,0 +1,146 @@
+{
+  "created_utc": "2026-10-26T07:04:12.076222+00:00",
+  "purpose": "Independent fixed-budget confirmation of whether apparent NN a=.2 versus no-bulk-fault point ordering is supported; do not run until desired ordering or overlap.",
+  "fixed_production_jobs": [
+    {
+      "d": 5,
+      "shots": 20000000,
+      "seed": 261026501
+    },
+    {
+      "d": 7,
+      "shots": 50000000,
+      "seed": 261026701
+    },
+    {
+      "d": 7,
+      "shots": 50000000,
+      "seed": 261026702
+    },
+    {
+      "d": 7,
+      "shots": 50000000,
+      "seed": 261026703
+    },
+    {
+      "d": 7,
+      "shots": 50000000,
+      "seed": 261026704
+    },
+    {
+      "d": 9,
+      "shots": 100000000,
+      "seed": 261026901
+    },
+    {
+      "d": 9,
+      "shots": 100000000,
+      "seed": 261026902
+    },
+    {
+      "d": 9,
+      "shots": 100000000,
+      "seed": 261026903
+    },
+    {
+      "d": 9,
+      "shots": 100000000,
+      "seed": 261026904
+    },
+    {
+      "d": 9,
+      "shots": 100000000,
+      "seed": 261026905
+    },
+    {
+      "d": 9,
+      "shots": 100000000,
+      "seed": 261026906
+    },
+    {
+      "d": 9,
+      "shots": 100000000,
+      "seed": 261026907
+    },
+    {
+      "d": 9,
+      "shots": 100000000,
+      "seed": 261026908
+    },
+    {
+      "d": 9,
+      "shots": 100000000,
+      "seed": 261026909
+    },
+    {
+      "d": 9,
+      "shots": 100000000,
+      "seed": 261026910
+    },
+    {
+      "d": 9,
+      "shots": 100000000,
+      "seed": 261026911
+    },
+    {
+      "d": 9,
+      "shots": 100000000,
+      "seed": 261026912
+    },
+    {
+      "d": 9,
+      "shots": 100000000,
+      "seed": 261026913
+    },
+    {
+      "d": 9,
+      "shots": 100000000,
+      "seed": 261026914
+    },
+    {
+      "d": 9,
+      "shots": 100000000,
+      "seed": 261026915
+    },
+    {
+      "d": 9,
+      "shots": 100000000,
+      "seed": 261026916
+    },
+    {
+      "d": 9,
+      "shots": 100000000,
+      "seed": 261026917
+    },
+    {
+      "d": 9,
+      "shots": 100000000,
+      "seed": 261026918
+    },
+    {
+      "d": 9,
+      "shots": 100000000,
+      "seed": 261026919
+    },
+    {
+      "d": 9,
+      "shots": 100000000,
+      "seed": 261026920
+    }
+  ],
+  "max_workers": 4,
+  "totals": {
+    "5": 20000000,
+    "7": 200000000,
+    "9": 2000000000
+  },
+  "pooling": "Only these independent confirmation seeds. Exclude pilot, smoke and challenge-decoder runs. Sum failure and chain counts. Never extend based on observed point ordering.",
+  "physical_intervention": "All block-internal data faults and all check-measurement faults zero. Retain independent p=.005 data faults in 11 boundary layers: initial,9 seams,final readout.",
+  "decoder": "Unchanged nominal full-chain MWPM, p=q=p_readout=.005.",
+  "preregistered_interpretation": "Report confidence intervals and two-sample binomial comparison against existing fixed NN counts. A lower point estimate alone is not superiority. Investigate significant discrepancy; never edit data or tune noise to enforce overlap.",
+  "source_sha256": {
+    "manuscript/figures/scripts/run_clean_bulk_chain.py": "5fee8254937a43a454ffd7852010b2a326d7150cc1f3f2827ab24c1c3121b761",
+    "manuscript/figures/scripts/run_clean_bulk_confirmation.py": "3f493954d9c419ecaf5df46c23ffd9657e3aadd6be0d2dc27550fa081d317706"
+  },
+  "launch_note": "Optional lower scheduling priority unavailable in sandbox; fallback to default priority. No samples were produced before this adjustment; budgets and seeds unchanged."
+}
